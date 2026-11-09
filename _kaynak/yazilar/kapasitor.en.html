@@ -1,0 +1,45 @@
+  <div class="blog-tag">Course project · Electricity and Magnetism</div>
+  <h1>We Built Our Own Capacitors: Measuring Picofarads from Foil and Wire</h1>
+  <div class="blog-meta">Ahmet Ulu · November 2026</div>
+
+  <p>For our electricity and magnetism course, my teammates and I built two capacitors from scratch: a <strong>cylindrical</strong> one made of nested conductors and a <strong>parallel-plate</strong> one made of aluminium foil. Then we measured them with a multimeter and an oscilloscope. The course teaches the topic with formulas; we wanted to see the formulas in real life.</p>
+
+  <div class="photo-grid">
+    <figure><img src="duzenek.jpg" class="blog-img" alt="A 100 kΩ resistor, oscilloscope probe and a foil parallel-plate capacitor on a breadboard" width="880" height="1100" loading="lazy" decoding="async"><figcaption>The setup: 100 kΩ resistor, oscilloscope probe and the foil plate capacitor</figcaption></figure>
+    <figure><img src="multimetre.jpg" class="blog-img" alt="Multimeter on the capacitance range showing 0.006 nF" width="880" height="1100" loading="lazy" decoding="async"><figcaption>Cylindrical capacitor: 0.006 nF = 6 pF on the multimeter</figcaption></figure>
+  </div>
+
+  <h3>1. Cylindrical capacitor</h3>
+  <p>We wound a stranded wire around a cable about <strong>4.5 cm</strong> long and insulated the outer layer with heat-shrink sleeving. The inner conductor and the outer winding are the two "plates" and the cable insulation between them is the dielectric. We aimed for about <strong>6 pF</strong>; the multimeter read <strong>0.006 nF</strong> on the nF range, which is <strong>6 pF</strong>.</p>
+  <p>On this range the last digit is 1 pF, so the result should be read as roughly ±1–2 pF. Still, getting such a small value to match the target was a nice confirmation.</p>
+
+  <h3>2. Parallel-plate capacitor</h3>
+  <p>We placed aluminium foil plates of about <strong>2.5 × 3 cm</strong> on both sides of an insulating board (foam board). The plate area is A = 7.5 cm² = 7.5 × 10⁻⁴ m². The capacitance of a parallel-plate capacitor is:</p>
+  <div class="formula"><span>C = ε₀ · εᵣ · A / d</span><small>ε₀ = 8.85 × 10⁻¹² F/m · εᵣ: dielectric constant of the insulator · d: distance between the plates</small></div>
+  <p>With the plates a few millimetres apart, the result is a few picofarads. That is so small it sits at the very bottom of what the multimeter can measure, so we used a second method.</p>
+
+  <h3>Measuring with an oscilloscope: the RC time constant</h3>
+  <p>We put the capacitor in series with a <strong>100 kΩ</strong> resistor and drove it with a 1 kHz square wave from a signal generator. On every rising edge the capacitor charges and the voltage rises exponentially. The time it takes to reach <strong>63%</strong> of the final voltage is the <strong>time constant τ</strong>:</p>
+  <div class="formula"><span>τ = R · C   →   C = τ / R</span><span>C = 2.88 µs / 100 kΩ = <b>28.8 pF</b></span></div>
+
+  <div class="photo-grid wide">
+    <figure><img src="sinyal-jeneratoru.jpg" class="blog-img" alt="Signal generator: 1 kHz square wave, 2 Vpp, 1 V DC offset" width="900" height="596" loading="lazy" decoding="async"><figcaption>Signal generator: 1 kHz square wave, 2 Vpp, 1 V offset</figcaption></figure>
+    <figure><img src="osiloskop.jpg" class="blog-img" alt="RC charging curve on the oscilloscope, cursors showing ΔX = 2.880 µs" width="1000" height="732" loading="lazy" decoding="async"><figcaption>Charging curve and cursors: ΔX = 2.880 µs (τ)</figcaption></figure>
+  </div>
+
+  <p>Two details mattered here. First, the generator is set for a 50 Ω load, so into our high-impedance circuit its output is twice the set value; we found the 63% point accordingly. Second, the <strong>28.8 pF</strong> we measured is not just our capacitor: the <strong>stray (parasitic) capacitance</strong> of the oscilloscope probe, breadboard strips and jumper wires is in there too, an estimated 20–25 pF. Taking that out leaves the foil capacitor at roughly <strong>1–8 pF</strong>.</p>
+
+  <div class="tech-box">
+    <h4>Results</h4>
+    <div class="tech-row"><span class="comp">Cylindrical (4.5 cm)</span><span class="detail">Multimeter: 0.006 nF ≈ 6 pF (target 6 pF)</span></div>
+    <div class="tech-row"><span class="comp">Parallel plate (2.5 × 3 cm)</span><span class="detail">Oscilloscope: τ = 2.88 µs → 28.8 pF total · ≈ 1–8 pF net</span></div>
+    <div class="tech-row"><span class="comp">Instruments</span><span class="detail">UNI-T UT89X · GW Instek MFG-2120MA · Rigol DS1052E</span></div>
+  </div>
+
+  <h3>What I took away</h3>
+  <ul>
+    <li>When measuring picofarads, <strong>the measurement setup itself</strong> can be bigger than the thing you measure. The probe and wires are part of the circuit.</li>
+    <li>For a cleaner result, repeat the measurement without the capacitor and subtract the two; we will do that next time.</li>
+    <li>We got a hands-on feel for why C = ε₀εᵣA/d means "small area, small capacitance".</li>
+  </ul>
+  <p>To calculate the time constant and cut-off frequency of an RC circuit, try my <a href="../tools/rc-filter.html">RC filter and time constant</a> calculator.</p>

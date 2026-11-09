@@ -64,40 +64,44 @@
 "2026-10-30"
 ],
 "en/about.html": [
-"e1e09273bd6206864196612ad8b749ae",
-"2026-10-30"
+"70a664ab6a0551be0ebc1de0e78d8773",
+"2026-11-09"
 ],
 "en/blog.html": [
-"b7233a0ce7edd536b90e14383d45cd4f",
-"2026-10-31"
+"f10f2943ea6bc9ba04402ad1a04c350d",
+"2026-11-09"
 ],
 "en/blog/adjustable-power-supply.html": [
-"f67a77992aeaaf3f42909dd90f7e85ff",
-"2026-10-31"
+"f8f3605d22236ab2206cadece930920d",
+"2026-11-09"
 ],
 "en/blog/class-d-amplifier-lc-filter.html": [
-"d03ba2cc349b4206d916734b5694534b",
-"2026-10-31"
+"0c7994116bfb3bdb3e2629d9a615f870",
+"2026-11-09"
 ],
 "en/blog/ev-charging-data-infrastructure.html": [
-"004246132a1b3b3dc8555d8b660c354d",
-"2026-10-31"
+"d230a96f925eca735d7662d73fe0802b",
+"2026-11-09"
+],
+"en/blog/homemade-capacitor-measurement.html": [
+"f1a22d9b2d04ec4449f270548ffeaf2d",
+"2026-11-09"
 ],
 "en/blog/kicad-pcb-design.html": [
-"6b6a05da292b9a0fc68077c04399df58",
-"2026-10-31"
+"c00003405893bdfa139f0df8d0b722b1",
+"2026-11-09"
 ],
 "en/blog/mustech-agro-website.html": [
-"d1739f6bf6aeb9e99cd3db2934ac5370",
-"2026-10-31"
+"03688596becc49e31b89cf3d93002e45",
+"2026-11-09"
 ],
 "en/blog/stm32-01-button-debounce.html": [
-"dd0788fdfd7604eeeabb17d0b8c140cf",
-"2026-10-31"
+"151432994d630cecfe243fb3d0af45c5",
+"2026-11-09"
 ],
 "en/blog/water-analysis-system.html": [
-"41c68b55800547b7f2b62d174c3fc57a",
-"2026-10-31"
+"73d34210b69e5acac12170eb619c4a7e",
+"2026-11-09"
 ],
 "en/contact.html": [
 "1755efa1bf19ba5fcb3228d8403560c1",
@@ -108,16 +112,16 @@
 "2026-10-30"
 ],
 "en/index.html": [
-"680dc21f55c2633200310bc470d3bfd7",
-"2026-10-31"
+"8ae92736c697b3d4a5fa2868c97db98e",
+"2026-11-09"
 ],
 "en/pcb-design-service.html": [
-"b5047dde42ac27c0c6b9b13b1df27b82",
-"2026-10-30"
+"44b7e064ff8c5468798f46319fc7d344",
+"2026-11-09"
 ],
 "en/projects.html": [
-"5816467bd6a9be91b6d6abbf51b824a7",
-"2026-10-31"
+"90210f61dc18df10e8fd3ed1b22a262c",
+"2026-11-09"
 ],
 "en/stm32-roadmap.html": [
 "05563a12cfa2f75048ead3a38d34f17d",
@@ -184,59 +188,63 @@
 "2026-10-30"
 ],
 "hakkimda.html": [
-"4f7c0eadede6d64b0754e279b98692cd",
-"2026-10-30"
+"7f81426ef64d818ec09c78d074d332e2",
+"2026-11-09"
 ],
 "iletisim.html": [
 "c4d866a51919ff45b59101b7e6b1c392",
 "2026-10-30"
 ],
 "index.html": [
-"67e457659b5f7c1ca90e754e62d52b45",
-"2026-10-31"
+"db495540b4ef88c7802cbeccf14e64d1",
+"2026-11-09"
 ],
 "pcb-tasarim-hizmeti.html": [
-"e2c210c4fbe310011602748eebc23afd",
-"2026-10-30"
+"09515be5c1a6a8f1512c6d5153a35926",
+"2026-11-09"
 ],
 "projeler.html": [
-"0443032d1f0a1c54a74a75e2293b667c",
-"2026-10-31"
+"aa9d3c46420df11b73457f5e62f0a0e3",
+"2026-11-09"
 ],
 "stm32-yol-haritasi.html": [
 "9d17790142c700a6f41dd6ecc93bf38f",
 "2026-10-30"
 ],
 "yazilar.html": [
-"8ff4d0adeb548d7082d01cd0d8fc1ce8",
-"2026-10-31"
+"ffe02192791c188ffbc2ce6de2c40892",
+"2026-11-09"
 ],
 "yazilar/akilli-tarim/su-analizi.html": [
-"1e965b67eb104e81acd5f56d5f36ce55",
-"2026-10-31"
+"6cb288172f43a97bfccdc8221aca6af7",
+"2026-11-09"
 ],
 "yazilar/class-d/class-d-amplifikator-lc-filtre.html": [
-"488e1b5c1c643f954893954241a7034c",
-"2026-10-31"
+"a889646e68f554ec93147b450fecfa93",
+"2026-11-09"
 ],
 "yazilar/ev-sarj/ev-sarj-altyapi.html": [
-"d09be0ad3ae07a1103db87d8085223c8",
-"2026-10-31"
+"9507ed2994dd65ad730c1edd37019ad4",
+"2026-11-09"
 ],
 "yazilar/mustech-web/mustech-agro-web-sitesi.html": [
-"71a5b163d7b55d1d21e6f0d0eb10911f",
-"2026-10-31"
+"5f9d1eaeae5809b8706d4329a4192b62",
+"2026-11-09"
 ],
 "yazilar/pcb-tasarim/kicad-pcb-tasarimlari.html": [
-"576683c9e167216fed152ad218965429",
-"2026-10-31"
+"23c49d499c930f89cc7370b138452234",
+"2026-11-09"
 ],
 "yazilar/pratik-projeler/guc-kaynagi/guc-kaynagi.html": [
-"924a9ca22817af8ffe04803f85cd53ee",
-"2026-10-31"
+"0f0776c49e191d2edeb0fd62ef0c935a",
+"2026-11-09"
+],
+"yazilar/pratik-projeler/kapasitor/kapasitor-yapimi-ve-olcumu.html": [
+"e52943f4be7ce8ead4df9fde6e262035",
+"2026-11-01"
 ],
 "yazilar/stm32/01-buton-debounce.html": [
-"40053e26bbee7a2a9bab13c7404724af",
-"2026-10-31"
+"4b7d4715e8b17fc5866b411c397184c8",
+"2026-11-09"
 ]
 }

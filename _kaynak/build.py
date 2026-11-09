@@ -30,11 +30,13 @@ FORMSPREE = 'https://formspree.io/f/mvzwyvky'
 # ---------------------------------------------------------------- opsiyonel
 BIONLUK = 'https://bionluk.com/ahmetuluu'
 # Bionluk rakamları (Ekim 2026 itibarıyla) — profil güncellendikçe burayı da güncelle
-STATS = [('8', 'tamamlanan sipariş', 'completed orders'),
+STATS = [('9', 'tamamlanan sipariş', 'completed orders'),
          ('5.0', 'Bionluk puanı', 'Bionluk rating'),
-         ('6/6', 'beş yıldızlı yorum', 'five-star reviews')]
+         ('7/7', 'beş yıldızlı yorum', 'five-star reviews')]
 # Gerçek Bionluk yorumları; Türkçesi kelimesi kelimesine, alıcı adları gizli
 REVIEWS = [
+ dict(tr='profesyonel biri. eksiksiz ve mükemmel bir çalışma oldu',
+      en='A true professional. The work was complete and excellent.'),
  dict(tr='Ahmet Bey, aklımdaki projeyi anlatmam sonucu tam olarak ihtiyacım olan pcb tasarımını çok kısa bir sürede geliştirdi. Kendisine çok teşekkür ediyorum. Güvenle çalışabilirsiniz.',
       en='After I described the project I had in mind, Ahmet developed exactly the PCB design I needed in a very short time. Many thanks to him. You can work with him with confidence.'),
  dict(tr='İhtiyaçlarım doğrultusundaki PCB yi tasarladı ve detaylarını hiç sıkılmadan anlattı teşekkürler',
@@ -109,6 +111,15 @@ GROUPS = [  # yazılar sayfasındaki gruplar (sıra önemli)
 ]
 
 POSTS = [  # en yeni en üstte
+ dict(slug='kapasitor', group='pratik', date=(2026, 11),
+      tr_url='yazilar/pratik-projeler/kapasitor/kapasitor-yapimi-ve-olcumu.html', en_url='en/blog/homemade-capacitor-measurement.html',
+      img_dir='yazilar/pratik-projeler/kapasitor/', thumb='assets/img/kapak/kapasitor.jpg',
+      keywords={'tr': ['kapasitör yapımı', 'paralel plakalı kapasitör', 'silindirik kapasitör', 'RC zaman sabiti', 'osiloskop', 'parazitik kapasitans'],
+                'en': ['homemade capacitor', 'parallel plate capacitor', 'cylindrical capacitor', 'RC time constant', 'oscilloscope', 'parasitic capacitance']},
+      tr=dict(kicker='Ders projesi · Elektrik ve Manyetizma', title='Kendi Kapasitörümüzü Yaptık: Folyo ve Telden pF Ölçümü', page_title='Kapasitör Yapımı ve Ölçümü: Paralel Plaka, Silindirik ve RC Zaman Sabiti',
+              desc='Elektrik ve manyetizma dersi projesi: telden silindirik ve alüminyum folyodan paralel plakalı kapasitör yaptık; multimetre ve osiloskopla RC zaman sabitinden pikofarad ölçtük.'),
+      en=dict(kicker='Course project · Electricity and Magnetism', title='We Built Our Own Capacitors: Measuring pF from Foil and Wire', page_title='Building and Measuring Capacitors: Parallel Plate, Cylindrical and the RC Time Constant',
+              desc='An electricity and magnetism course project: we built a cylindrical capacitor from wire and a parallel-plate one from aluminium foil, then measured picofarads with a multimeter and from the RC time constant on an oscilloscope.')),
  dict(slug='class-d', group='donanim', date=(2026, 10),
       tr_url='yazilar/class-d/class-d-amplifikator-lc-filtre.html', en_url='en/blog/class-d-amplifier-lc-filter.html',
       img_dir='yazilar/class-d/', thumb='assets/img/kapak/class-d.jpg',
@@ -170,8 +181,8 @@ POST = {p['slug']: p for p in POSTS}
 PROJECTS = [
  dict(kind='main', year='2025–2026', cover='assets/img/kapak/pcb-tasarim.jpg', posts=['pcb-tasarim'],
       tags=['PCB Tasarımı', 'KiCad', 'ESP32', 'Freelance'],
-      tr=dict(title='Freelance PCB Tasarımı', desc='Bionluk üzerinden müşterilere özel şematik ve PCB tasarımı: ihtiyacı dinlemekten üretime hazır dosyalara kadar. 8 sipariş, 5.0 puan.'),
-      en=dict(title='Freelance PCB Design', desc='Custom schematic and PCB design for clients on Bionluk, from understanding the need to production-ready files. 8 orders, 5.0 rating.')),
+      tr=dict(title='Freelance PCB Tasarımı', desc='Bionluk üzerinden müşterilere özel şematik ve PCB tasarımı: ihtiyacı dinlemekten üretime hazır dosyalara kadar. 9 sipariş, 5.0 puan.'),
+      en=dict(title='Freelance PCB Design', desc='Custom schematic and PCB design for clients on Bionluk, from understanding the need to production-ready files. 9 orders, 5.0 rating.')),
  dict(kind='main', year='2026', cover='assets/img/kapak/class-d.jpg', posts=['class-d'],
       tags=['PCB Tasarımı', 'KiCad', 'Ses Elektroniği', 'EMI', 'MAX98357A'],
       tr=dict(title='Class D Amplifikatör ve LC Çıkış Filtresi', desc='MAX98357A I²S Class D amplifikatörlü, diferansiyel LC çıkış filtreli 2 katmanlı PCB. Anahtarlama gürültüsünü ve EMI\'yi azaltmayı hedefleyen, filtre öncesi ve sonrası ölçüm noktaları olan bir tasarım.'),
@@ -198,6 +209,10 @@ PROJECTS = [
       tags=['Raspberry Pi', 'Python', 'C++', 'Otomasyon'],
       tr=dict(title='Topraksız Tarım Projesi', desc='Hidroponik yöntemle bitki yetiştirmeyi otomatikleştiren sistem. pH ve EC değerlerini ölçerek dozaj pompalarını kontrol eder.'),
       en=dict(title='Hydroponics Project', desc='A system that automates growing plants hydroponically. It measures pH and EC values and controls the dosing pumps.')),
+ dict(kind='small', year='2026', cover='assets/img/kapak/kapasitor.jpg', posts=['kapasitor'],
+      tags=['Ders Projesi', 'Ölçüm', 'Osiloskop'],
+      tr=dict(title='Kendi Kapasitörümüz: pF Ölçümü', desc='Elektrik ve manyetizma dersi için telden silindirik ve folyodan paralel plakalı kapasitör yapıp multimetre ve osiloskopla (RC zaman sabiti) ölçtük.'),
+      en=dict(title='Homemade Capacitors: Measuring pF', desc='For an electricity and magnetism course we built a cylindrical capacitor from wire and a parallel-plate one from foil, and measured them with a multimeter and an oscilloscope (RC time constant).')),
  dict(kind='small', year='2026', cover='assets/img/kapak/guc-kaynagi.jpg', posts=['guc-kaynagi'],
       tags=['LM2596', 'Güç Elektroniği', 'Lehim'],
       tr=dict(title='12V DC Ayarlı Güç Kaynağı', desc='LM2596 buck modülünün trimpotu yerine dışarıdan çevrilebilen 10 tur hassas potansiyometre ve dijital voltmetre.'),
@@ -205,7 +220,7 @@ PROJECTS = [
 ]
 FEATURED = [0, 1, 4]  # ana sayfadaki projeler (PROJECTS indeksleri)
 
-TAG_EN = {'Ses Elektroniği': 'Audio Electronics', 'Gömülü Sistemler': 'Embedded Systems', 'Roket': 'Rocketry', 'Register': 'Registers', 'Uygulama': 'App', 'Web Tasarımı': 'Web Design', 'PCB Tasarımı': 'PCB Design', 'Sensör': 'Sensors', 'Enerji': 'Energy', 'Otomasyon': 'Automation', 'Güç Elektroniği': 'Power Electronics',
+TAG_EN = {'Ders Projesi': 'Course Project', 'Ölçüm': 'Measurement', 'Osiloskop': 'Oscilloscope', 'Ses Elektroniği': 'Audio Electronics', 'Gömülü Sistemler': 'Embedded Systems', 'Roket': 'Rocketry', 'Register': 'Registers', 'Uygulama': 'App', 'Web Tasarımı': 'Web Design', 'PCB Tasarımı': 'PCB Design', 'Sensör': 'Sensors', 'Enerji': 'Energy', 'Otomasyon': 'Automation', 'Güç Elektroniği': 'Power Electronics',
           'Lehim': 'Soldering', 'PCB Tasarımı': 'PCB Design'}
 
 # ---------------------------------------------------------------- yardımcılar
@@ -547,7 +562,7 @@ def reviews_block(lang):
           <div class="review-stars" aria-label="5/5">★★★★★</div>
           <blockquote>“{esc(r[lang])}”</blockquote>
           <figcaption>{who}{note}</figcaption>
-        </figure>''' for r in REVIEWS)
+        </figure>''' for r in REVIEWS[:3])
     more = f'<a class="section-link" href="{BIONLUK}" target="_blank" rel="noopener">{s["reviews_all"]}</a>' if BIONLUK else ''
     return f'''      <section class="section">
         <div class="section-head"><h2 class="section-title">{s["reviews"]}</h2>{more}</div>
@@ -825,7 +840,7 @@ def build_home(lang):
         b1, b2 = 'Projelerime bak', 'İletişime geç'
         avail = 'Freelance PCB işlerine açığım'
         uni, uni2 = 'Abdullah Gül Üniversitesi', 'Elektrik-Elektronik Müh.'
-        st_h, st_sub, st_link = 'Bionluk puanı', '8 tamamlanan sipariş · 6/6 beş yıldız', 'Profilim →'
+        st_h, st_sub, st_link = 'Bionluk puanı', '9 tamamlanan sipariş · 7/7 beş yıldız', 'Profilim →'
         stack_h = 'Kullandıklarım'
         now_h, now_1, now_2, now_3 = 'Şu an', 'MUSTECH\'te gömülü sistemler geliştiricisi', 'Bionluk\'ta freelance PCB tasarımı', 'AGÜ Roket Takımı üyesi'
         feat_k = 'Öne çıkan'
@@ -844,7 +859,7 @@ def build_home(lang):
         b1, b2 = 'See my projects', 'Get in touch'
         avail = 'Open to freelance PCB work'
         uni, uni2 = 'Abdullah Gül University', 'Electrical & Electronics Eng.'
-        st_h, st_sub, st_link = 'Bionluk rating', '8 completed orders · 6/6 five-star', 'My profile →'
+        st_h, st_sub, st_link = 'Bionluk rating', '9 completed orders · 7/7 five-star', 'My profile →'
         stack_h = 'My toolkit'
         now_h, now_1, now_2, now_3 = 'Now', 'Embedded systems developer at MUSTECH', 'Freelance PCB design on Bionluk', 'Member of the AGÜ rocket team'
         feat_k = 'Featured'
@@ -968,7 +983,7 @@ ABOUT = {
         ('Gömülü Sistemler Geliştiricisi', 'MUSTECH · Kayseri', 'Şubat 2026 — Devam ediyor',
          'IoT tabanlı çevresel izleme sistemleri için gömülü yazılım ve donanım arayüzleri; düşük gürültülü sensör arayüz devreleri ve sensör düğümlerinden bulut veritabanına uzanan veri hatları.', None),
         ('Freelance PCB Tasarımcısı', 'Bionluk · Uzaktan', '2025 — Devam ediyor',
-         'Müşterilere özel şematik ve PCB tasarımı; ihtiyacı anlamaktan üretime hazır dosyalara kadar tüm süreç. 8 tamamlanan sipariş, 5.0 puan.', 'pcb-tasarim')],
+         'Müşterilere özel şematik ve PCB tasarımı; ihtiyacı anlamaktan üretime hazır dosyalara kadar tüm süreç. 9 tamamlanan sipariş, 5.0 puan.', 'pcb-tasarim')],
    read_more='Örnek tasarımlar →',
    skills_h='Yetenekler',
    skills=[('Yazılım', ['Python', 'C', 'C++']), ('Donanım ve Kartlar', ['ESP32', 'STM32', 'Arduino', 'Raspberry Pi']),
@@ -985,7 +1000,7 @@ ABOUT = {
         ('Embedded Systems Developer', 'MUSTECH · Kayseri', 'February 2026 — Present',
          'Embedded firmware and hardware interfaces for IoT-based environmental monitoring systems; low-noise sensor interface circuits and data pipelines from sensor nodes to cloud databases.', None),
         ('Freelance PCB Designer', 'Bionluk · Remote', '2025 — Present',
-         'Custom schematic and PCB design for clients, covering the whole process from understanding the need to production-ready files. 8 completed orders, 5.0 rating.', 'pcb-tasarim')],
+         'Custom schematic and PCB design for clients, covering the whole process from understanding the need to production-ready files. 9 completed orders, 5.0 rating.', 'pcb-tasarim')],
    read_more='Example designs →',
    skills_h='Skills',
    skills=[('Software', ['Python', 'C', 'C++']), ('Hardware & Boards', ['ESP32', 'STM32', 'Arduino', 'Raspberry Pi']),

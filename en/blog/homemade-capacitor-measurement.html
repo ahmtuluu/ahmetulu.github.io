@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Building and Measuring Capacitors: Parallel Plate, Cylindrical and the RC Time Constant — Ahmet Ulu</title>
+<meta name="description" content="An electricity and magnetism course project: we built a cylindrical capacitor from wire and a parallel-plate one from aluminium foil, then measured picofarads with a multimeter and from the RC time constant on an oscilloscope.">
+<meta name="author" content="Ahmet Ulu">
+<meta name="theme-color" content="#0a0f1c">
+<link rel="canonical" href="https://ahmetulu.com.tr/en/blog/homemade-capacitor-measurement.html">
+<link rel="alternate" hreflang="tr" href="https://ahmetulu.com.tr/yazilar/pratik-projeler/kapasitor/kapasitor-yapimi-ve-olcumu.html">
+<link rel="alternate" hreflang="en" href="https://ahmetulu.com.tr/en/blog/homemade-capacitor-measurement.html">
+<link rel="alternate" hreflang="x-default" href="https://ahmetulu.com.tr/yazilar/pratik-projeler/kapasitor/kapasitor-yapimi-ve-olcumu.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Ahmet Ulu">
+<meta property="og:title" content="Building and Measuring Capacitors: Parallel Plate, Cylindrical and the RC Time Constant — Ahmet Ulu">
+<meta property="og:description" content="An electricity and magnetism course project: we built a cylindrical capacitor from wire and a parallel-plate one from aluminium foil, then measured picofarads with a multimeter and from the RC time constant on an oscilloscope.">
+<meta property="og:url" content="https://ahmetulu.com.tr/en/blog/homemade-capacitor-measurement.html">
+<meta property="og:image" content="https://ahmetulu.com.tr/assets/img/kapak/kapasitor.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/style.css?v=0874c1f7">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "We Built Our Own Capacitors: Measuring pF from Foil and Wire", "description": "An electricity and magnetism course project: we built a cylindrical capacitor from wire and a parallel-plate one from aluminium foil, then measured picofarads with a multimeter and from the RC time constant on an oscilloscope.", "image": "https://ahmetulu.com.tr/assets/img/kapak/kapasitor.jpg", "datePublished": "2026-11-01", "dateModified": "2026-11-01", "inLanguage": "en", "mainEntityOfPage": "https://ahmetulu.com.tr/en/blog/homemade-capacitor-measurement.html", "author": {"@type": "Person", "name": "Ahmet Ulu", "url": "https://ahmetulu.com.tr/"}, "keywords": "homemade capacitor, parallel plate capacitor, cylindrical capacitor, RC time constant, oscilloscope, parasitic capacitance"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Ahmet Ulu", "item": "https://ahmetulu.com.tr/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://ahmetulu.com.tr/en/blog.html"}, {"@type": "ListItem", "position": 3, "name": "We Built Our Own Capacitors: Measuring pF from Foil and Wire", "item": "https://ahmetulu.com.tr/en/blog/homemade-capacitor-measurement.html"}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#icerik">Skip to content</a>
+<header class="site-nav">
+  <a href="../../en/index.html" class="nav-logo"><span class="nav-logo-mark" aria-hidden="true">A</span>Ahmet Ulu</a>
+  <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+  <ul class="nav-links" id="menu">
+    <li><a href="../../en/about.html">About</a></li>
+    <li><a href="../../en/education.html">Education</a></li>
+    <li><a href="../../en/projects.html">Projects</a></li>
+    <li><a href="../../en/blog.html" aria-current="page">Blog</a></li>
+    <li><a href="../../en/tools.html">Tools</a></li>
+    <li><a href="../../en/contact.html">Contact</a></li>
+    <li class="nav-lang"><a href="../../yazilar/pratik-projeler/kapasitor/kapasitor-yapimi-ve-olcumu.html" hreflang="tr" lang="tr" aria-label="Türkçe">TR</a></li>
+  </ul>
+</header>
+<div class="read-progress" aria-hidden="true"><span></span></div>
+<main id="icerik">
+<article class="wrap-narrow article">
+  <a href="../../en/blog.html" class="back-link">← All posts</a>
+  <div class="blog-tag">Course project · Electricity and Magnetism</div>
+  <h1>We Built Our Own Capacitors: Measuring Picofarads from Foil and Wire</h1>
+  <div class="blog-meta">Ahmet Ulu · November 2026 · 3 min read</div>
+  <details class="toc">
+    <summary>Contents</summary>
+    <ol><li><a href="#1-cylindrical-capacitor">1. Cylindrical capacitor</a></li><li><a href="#2-parallel-plate-capacitor">2. Parallel-plate capacitor</a></li><li><a href="#measuring-with-an-oscilloscope-the-rc-time-constant">Measuring with an oscilloscope: the RC time constant</a></li><li><a href="#what-i-took-away">What I took away</a></li></ol>
+  </details>
+
+  <p>For our electricity and magnetism course, my teammates and I built two capacitors from scratch: a <strong>cylindrical</strong> one made of nested conductors and a <strong>parallel-plate</strong> one made of aluminium foil. Then we measured them with a multimeter and an oscilloscope. The course teaches the topic with formulas; we wanted to see the formulas in real life.</p>
+
+  <div class="photo-grid">
+    <figure><img src="../../yazilar/pratik-projeler/kapasitor/duzenek.jpg" class="blog-img" alt="A 100 kΩ resistor, oscilloscope probe and a foil parallel-plate capacitor on a breadboard" width="880" height="1100" loading="lazy" decoding="async"><figcaption>The setup: 100 kΩ resistor, oscilloscope probe and the foil plate capacitor</figcaption></figure>
+    <figure><img src="../../yazilar/pratik-projeler/kapasitor/multimetre.jpg" class="blog-img" alt="Multimeter on the capacitance range showing 0.006 nF" width="880" height="1100" loading="lazy" decoding="async"><figcaption>Cylindrical capacitor: 0.006 nF = 6 pF on the multimeter</figcaption></figure>
+  </div>
+
+  <h3 id="1-cylindrical-capacitor">1. Cylindrical capacitor</h3>
+  <p>We wound a stranded wire around a cable about <strong>4.5 cm</strong> long and insulated the outer layer with heat-shrink sleeving. The inner conductor and the outer winding are the two "plates" and the cable insulation between them is the dielectric. We aimed for about <strong>6 pF</strong>; the multimeter read <strong>0.006 nF</strong> on the nF range, which is <strong>6 pF</strong>.</p>
+  <p>On this range the last digit is 1 pF, so the result should be read as roughly ±1–2 pF. Still, getting such a small value to match the target was a nice confirmation.</p>
+
+  <h3 id="2-parallel-plate-capacitor">2. Parallel-plate capacitor</h3>
+  <p>We placed aluminium foil plates of about <strong>2.5 × 3 cm</strong> on both sides of an insulating board (foam board). The plate area is A = 7.5 cm² = 7.5 × 10⁻⁴ m². The capacitance of a parallel-plate capacitor is:</p>
+  <div class="formula"><span>C = ε₀ · εᵣ · A / d</span><small>ε₀ = 8.85 × 10⁻¹² F/m · εᵣ: dielectric constant of the insulator · d: distance between the plates</small></div>
+  <p>With the plates a few millimetres apart, the result is a few picofarads. That is so small it sits at the very bottom of what the multimeter can measure, so we used a second method.</p>
+
+  <h3 id="measuring-with-an-oscilloscope-the-rc-time-constant">Measuring with an oscilloscope: the RC time constant</h3>
+  <p>We put the capacitor in series with a <strong>100 kΩ</strong> resistor and drove it with a 1 kHz square wave from a signal generator. On every rising edge the capacitor charges and the voltage rises exponentially. The time it takes to reach <strong>63%</strong> of the final voltage is the <strong>time constant τ</strong>:</p>
+  <div class="formula"><span>τ = R · C   →   C = τ / R</span><span>C = 2.88 µs / 100 kΩ = <b>28.8 pF</b></span></div>
+
+  <div class="photo-grid wide">
+    <figure><img src="../../yazilar/pratik-projeler/kapasitor/sinyal-jeneratoru.jpg" class="blog-img" alt="Signal generator: 1 kHz square wave, 2 Vpp, 1 V DC offset" width="900" height="596" loading="lazy" decoding="async"><figcaption>Signal generator: 1 kHz square wave, 2 Vpp, 1 V offset</figcaption></figure>
+    <figure><img src="../../yazilar/pratik-projeler/kapasitor/osiloskop.jpg" class="blog-img" alt="RC charging curve on the oscilloscope, cursors showing ΔX = 2.880 µs" width="1000" height="732" loading="lazy" decoding="async"><figcaption>Charging curve and cursors: ΔX = 2.880 µs (τ)</figcaption></figure>
+  </div>
+
+  <p>Two details mattered here. First, the generator is set for a 50 Ω load, so into our high-impedance circuit its output is twice the set value; we found the 63% point accordingly. Second, the <strong>28.8 pF</strong> we measured is not just our capacitor: the <strong>stray (parasitic) capacitance</strong> of the oscilloscope probe, breadboard strips and jumper wires is in there too, an estimated 20–25 pF. Taking that out leaves the foil capacitor at roughly <strong>1–8 pF</strong>.</p>
+
+  <div class="tech-box">
+    <h4>Results</h4>
+    <div class="tech-row"><span class="comp">Cylindrical (4.5 cm)</span><span class="detail">Multimeter: 0.006 nF ≈ 6 pF (target 6 pF)</span></div>
+    <div class="tech-row"><span class="comp">Parallel plate (2.5 × 3 cm)</span><span class="detail">Oscilloscope: τ = 2.88 µs → 28.8 pF total · ≈ 1–8 pF net</span></div>
+    <div class="tech-row"><span class="comp">Instruments</span><span class="detail">UNI-T UT89X · GW Instek MFG-2120MA · Rigol DS1052E</span></div>
+  </div>
+
+  <h3 id="what-i-took-away">What I took away</h3>
+  <ul>
+    <li>When measuring picofarads, <strong>the measurement setup itself</strong> can be bigger than the thing you measure. The probe and wires are part of the circuit.</li>
+    <li>For a cleaner result, repeat the measurement without the capacitor and subtract the two; we will do that next time.</li>
+    <li>We got a hands-on feel for why C = ε₀εᵣA/d means "small area, small capacitance".</li>
+  </ul>
+  <p>To calculate the time constant and cut-off frequency of an RC circuit, try my <a href="../tools/rc-filter.html">RC filter and time constant</a> calculator.</p>
+
+  <div class="share">
+    <span class="share-label">Share</span>
+    <a class="share-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//ahmetulu.com.tr/en/blog/homemade-capacitor-measurement.html" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="share-btn" href="https://twitter.com/intent/tweet?url=https%3A//ahmetulu.com.tr/en/blog/homemade-capacitor-measurement.html&amp;text=We%20Built%20Our%20Own%20Capacitors%3A%20Measuring%20pF%20from%20Foil%20and%20Wire" target="_blank" rel="noopener">X</a>
+    <a class="share-btn" href="https://wa.me/?text=We%20Built%20Our%20Own%20Capacitors%3A%20Measuring%20pF%20from%20Foil%20and%20Wire%20https%3A//ahmetulu.com.tr/en/blog/homemade-capacitor-measurement.html" target="_blank" rel="noopener">WhatsApp</a>
+    <button class="share-btn" type="button" data-copy="https://ahmetulu.com.tr/en/blog/homemade-capacitor-measurement.html" data-copied="Copied ✓">Copy link</button>
+  </div>
+
+  <aside class="author">
+    <div class="mono sm" aria-hidden="true"><span>AU</span></div>
+    <div>
+      <div class="author-name">Ahmet Ulu</div>
+      <p>Electrical and electronics engineering student at Abdullah Gül University; embedded systems developer at MUSTECH, AGÜ rocket team member and freelance PCB designer.</p>
+      <div class="author-links"><a href="../../en/about.html">About me →</a><a href="https://www.linkedin.com/in/ahmet-ulu-16099832b/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/ahmtuluu" target="_blank" rel="noopener">GitHub</a></div>
+    </div>
+  </aside>
+
+  <nav class="post-nav" aria-label="More posts">
+    <div class="post-nav-title">More posts</div>
+<a href="../../en/blog/class-d-amplifier-lc-filter.html" class="post-item" data-filter-item data-tags="Hardware Designs">
+  <img class="post-thumb" src="../../assets/img/kapak/class-d.jpg" alt="" width="96" height="72" loading="lazy" decoding="async">
+  <div class="post-info"><div class="post-kicker">PCB Design · Audio electronics</div><div class="post-title">EMI in Class D Amplifiers and an LC Output Filter</div><div class="post-date">October 2026 · 4 min read</div></div>
+  <span class="post-arrow" aria-hidden="true">→</span>
+</a>
+<a href="../../en/blog/stm32-01-button-debounce.html" class="post-item" data-filter-item data-tags="My STM32 Roadmap">
+  <img class="post-thumb" src="../../assets/img/kapak/stm32-01.jpg" alt="" width="96" height="72" loading="lazy" decoding="async">
+  <div class="post-info"><div class="post-kicker">My STM32 Roadmap · Part 1</div><div class="post-title">Reading a Button and Debouncing on the STM32F407</div><div class="post-date">October 2026 · 10 min read</div></div>
+  <span class="post-arrow" aria-hidden="true">→</span>
+</a>
+<a href="../../en/blog/mustech-agro-website.html" class="post-item" data-filter-item data-tags="Web Projects">
+  <img class="post-thumb" src="../../assets/img/kapak/mustech-web.jpg" alt="" width="96" height="72" loading="lazy" decoding="async">
+  <div class="post-info"><div class="post-kicker">Web Design · MUSTECH</div><div class="post-title">The MUSTECH Agro Website</div><div class="post-date">October 2026 · 4 min read</div></div>
+  <span class="post-arrow" aria-hidden="true">→</span>
+</a>
+<a href="../../en/blog/kicad-pcb-design.html" class="post-item" data-filter-item data-tags="PCB Designs">
+  <img class="post-thumb" src="../../assets/img/kapak/pcb-tasarim.jpg" alt="" width="96" height="72" loading="lazy" decoding="async">
+  <div class="post-info"><div class="post-kicker">PCB Design · Freelance</div><div class="post-title">PCB Design with KiCad: Boards I Designed for Clients</div><div class="post-date">October 2026 · 6 min read</div></div>
+  <span class="post-arrow" aria-hidden="true">→</span>
+</a>
+<a href="../../en/blog/adjustable-power-supply.html" class="post-item" data-filter-item data-tags="Practical Projects">
+  <img class="post-thumb" src="../../assets/img/kapak/guc-kaynagi.jpg" alt="" width="96" height="72" loading="lazy" decoding="async">
+  <div class="post-info"><div class="post-kicker">Practical Project</div><div class="post-title">12V DC Adjustable Power Supply — LM2596 Mod</div><div class="post-date">April 2026 · 3 min read</div></div>
+  <span class="post-arrow" aria-hidden="true">→</span>
+</a>
+<a href="../../en/blog/ev-charging-data-infrastructure.html" class="post-item" data-filter-item data-tags="EV Charging Station Optimization">
+  <img class="post-thumb" src="../../assets/img/kapak/ev-sarj.jpg" alt="" width="96" height="72" loading="lazy" decoding="async">
+  <div class="post-info"><div class="post-kicker">EV Charging · Step 1</div><div class="post-title">Raspberry Pi and the Data Infrastructure</div><div class="post-date">April 2026 · 2 min read</div></div>
+  <span class="post-arrow" aria-hidden="true">→</span>
+</a>
+<a href="../../en/blog/water-analysis-system.html" class="post-item" data-filter-item data-tags="Smart Agriculture System">
+  <img class="post-thumb" src="../../assets/img/kapak/akilli-tarim.jpg" alt="" width="96" height="72" loading="lazy" decoding="async">
+  <div class="post-info"><div class="post-kicker">Smart Agriculture · Step 1</div><div class="post-title">Water Analysis System</div><div class="post-date">March 2026 · 6 min read</div></div>
+  <span class="post-arrow" aria-hidden="true">→</span>
+</a>
+  </nav>
+</article>
+</main>
+<footer class="site-footer">
+  <nav class="wrap footer-tools" aria-label="Popular calculators"><a class="ft-k" href="../../en/tools.html">Calculators</a><a href="../../en/tools/resistor-color-code.html">Resistor color code</a><a href="../../en/tools/led-resistor.html">LED resistor</a><a href="../../en/tools/ohms-law.html">Ohm&#x27;s law</a><a href="../../en/tools/smd-code.html">SMD code decoder</a><a href="../../en/tools/voltage-divider.html">Voltage divider</a><a href="../../en/tools/pcb-trace-width.html">PCB trace width</a><a href="../../en/tools/awg-wire.html">AWG ↔ mm²</a><a href="../../en/tools/555-timer.html">555 timer</a></nav>
+  <div class="wrap">
+    <div class="footer-copy">© 2026 Ahmet Ulu · Kayseri</div>
+    <div class="footer-social">
+      <a href="https://github.com/ahmtuluu" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/ahmet-ulu-16099832b/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://bionluk.com/ahmetuluu" target="_blank" rel="noopener">Bionluk</a>
+      <a href="mailto:ahulu2006@gmail.com">Email</a>
+    </div>
+  </div>
+</footer>
+<dialog class="cv-dialog" id="cvDialog" aria-labelledby="cvDlgTitle">
+  <div class="cv-dlg-inner">
+    <div class="cv-dlg-head"><div><h2 id="cvDlgTitle">Download my CV</h2><p>Which language do you need? Both are one page and up to date (October 2026).</p></div><button type="button" class="cv-close" data-cv-close aria-label="Close">×</button></div>
+    <div class="cv-opts"><div class="cv-opt is-first"><a class="cv-prev" href="../../assets/ahmet-ulu-cv.pdf" target="_blank" rel="noopener" hreflang="en" aria-label="English CV — preview"><img src="../../assets/img/cv/cv-en.jpg" alt="" width="520" height="322" loading="lazy" decoding="async"><span class="cv-code">EN</span></a><div class="cv-opt-body"><div class="cv-opt-head"><span class="cv-lang">English</span><span class="cv-rec">This page</span></div><div class="cv-sub">For international applications</div><div class="cv-meta">1 page · PDF · 54 KB</div><div class="cv-actions"><a class="btn btn-primary cv-dl" href="../../assets/ahmet-ulu-cv.pdf" download="Ahmet_Ulu_CV_EN.pdf" hreflang="en"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>Download</a><a class="cv-view" href="../../assets/ahmet-ulu-cv.pdf" target="_blank" rel="noopener" hreflang="en">Preview ↗</a></div></div></div><div class="cv-opt"><a class="cv-prev" href="../../assets/ahmet-ulu-cv-tr.pdf" target="_blank" rel="noopener" hreflang="tr" aria-label="Türkçe CV — preview"><img src="../../assets/img/cv/cv-tr.jpg" alt="" width="520" height="322" loading="lazy" decoding="async"><span class="cv-code">TR</span></a><div class="cv-opt-body"><div class="cv-opt-head"><span class="cv-lang">Türkçe</span></div><div class="cv-sub">For companies in Türkiye</div><div class="cv-meta">1 page · PDF · 55 KB</div><div class="cv-actions"><a class="btn btn-ghost cv-dl" href="../../assets/ahmet-ulu-cv-tr.pdf" download="Ahmet_Ulu_CV_TR.pdf" hreflang="tr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>Download</a><a class="cv-view" href="../../assets/ahmet-ulu-cv-tr.pdf" target="_blank" rel="noopener" hreflang="tr">Preview ↗</a></div></div></div></div>
+    <p class="cv-note">My phone number is left out of the web version for privacy; feel free to ask for it by email.</p>
+  </div>
+</dialog>
+<script src="../../assets/js/main.js?v=d6a01248" defer></script>
+</body>
+</html>

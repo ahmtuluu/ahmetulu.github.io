@@ -1,0 +1,45 @@
+  <div class="blog-tag">Ders projesi · Elektrik ve Manyetizma</div>
+  <h1>Kendi Kapasitörümüzü Yaptık: Folyo ve Telden Pikofarad Ölçümü</h1>
+  <div class="blog-meta">Ahmet Ulu · Kasım 2026</div>
+
+  <p>Okuldaki elektrik ve manyetizma dersi için ekip arkadaşlarımla birlikte iki kapasitörü sıfırdan yaptık: biri iç içe geçmiş iletkenlerden oluşan <strong>silindirik</strong>, diğeri alüminyum folyodan <strong>paralel plakalı</strong> bir kapasitör. Ardından değerlerini multimetre ve osiloskopla ölçtük. Konu derste formülle anlatılıyor; burada formülün karşılığını gerçekte görmek istedik.</p>
+
+  <div class="photo-grid">
+    <figure><img src="duzenek.jpg" class="blog-img" alt="Breadboard üzerinde 100 kΩ direnç, osiloskop probu ve alüminyum folyodan yapılmış plaka kapasitör" width="880" height="1100" loading="lazy" decoding="async"><figcaption>Ölçüm düzeneği: 100 kΩ direnç, osiloskop probu ve folyo plakalı kapasitör</figcaption></figure>
+    <figure><img src="multimetre.jpg" class="blog-img" alt="Multimetre kapasite kademesinde 0.006 nF gösteriyor" width="880" height="1100" loading="lazy" decoding="async"><figcaption>Silindirik kapasitör: multimetrede 0,006 nF = 6 pF</figcaption></figure>
+  </div>
+
+  <h3>1. Silindirik kapasitör</h3>
+  <p>Yaklaşık <strong>4,5 cm</strong> uzunluğunda bir kablonun üzerine çok damarlı bir tel sardık ve en dış katmanı makaronla yalıttık. İçteki iletken ile dıştaki sargı iki "plaka", aradaki kablo yalıtımı da dielektrik görevi görüyor. Hedefimiz yaklaşık <strong>6 pF</strong>'tı; multimetre nF kademesinde <strong>0,006 nF</strong>, yani <strong>6 pF</strong> gösterdi.</p>
+  <p>Bu kademede ekranın son basamağı 1 pF olduğu için sonuç ±1–2 pF civarında okunmalı. Yine de bu kadar küçük bir değerin hedefle aynı çıkması güzel bir doğrulama oldu.</p>
+
+  <h3>2. Paralel plakalı kapasitör</h3>
+  <p>Yalıtkan bir malzemenin (fotoblok) iki yüzüne yaklaşık <strong>2,5 × 3 cm</strong> boyutunda alüminyum folyo plakalar yerleştirdik. Plaka alanı A = 7,5 cm² = 7,5 × 10⁻⁴ m². Paralel plakalı kapasitörün değeri:</p>
+  <div class="formula"><span>C = ε₀ · εᵣ · A / d</span><small>ε₀ = 8,85 × 10⁻¹² F/m · εᵣ: yalıtkanın dielektrik sabiti · d: plakalar arası mesafe</small></div>
+  <p>Plakalar arası mesafe birkaç milimetre olunca sonuç birkaç pikofarad çıkıyor. Bu değer o kadar küçük ki multimetrenin ölçebileceği sınırın dibinde kalıyor; bu yüzden ikinci bir yöntem kullandık.</p>
+
+  <h3>Osiloskopla ölçüm: RC zaman sabiti</h3>
+  <p>Kapasitörü <strong>100 kΩ</strong>'luk bir dirençle seri bağlayıp sinyal jeneratöründen 1 kHz kare dalga uyguladık. Her yükselen kenarda kapasitör dolarken gerilim üstel olarak artıyor. Gerilimin son değerinin <strong>%63</strong>'üne ulaşması için geçen süre <strong>zaman sabiti τ</strong>:</p>
+  <div class="formula"><span>τ = R · C   →   C = τ / R</span><span>C = 2,88 µs / 100 kΩ = <b>28,8 pF</b></span></div>
+
+  <div class="photo-grid wide">
+    <figure><img src="sinyal-jeneratoru.jpg" class="blog-img" alt="Sinyal jeneratörü: 1 kHz kare dalga, 2 Vpp, 1 V DC ofset" width="900" height="596" loading="lazy" decoding="async"><figcaption>Sinyal jeneratörü: 1 kHz kare dalga, 2 Vpp, 1 V ofset</figcaption></figure>
+    <figure><img src="osiloskop.jpg" class="blog-img" alt="Osiloskopta RC şarj eğrisi, imleçlerle ölçülen ΔX = 2.880 µs" width="1000" height="732" loading="lazy" decoding="async"><figcaption>Şarj eğrisi ve imleçler: ΔX = 2,880 µs (τ)</figcaption></figure>
+  </div>
+
+  <p>Burada iki ayrıntı önemliydi. Birincisi, jeneratör 50 Ω'luk yüke göre ayarlı olduğu için yüksek empedanslı devremizde çıkış ayarlanan değerin iki katı oluyor; %63 noktasını buna göre bulduk. İkincisi, ölçtüğümüz <strong>28,8 pF</strong> yalnızca bizim kapasitörümüz değil: osiloskop probu, breadboard yolları ve jumper kabloların kendi <strong>kaçak (parazitik) kapasitansı</strong> da bu sayının içinde ve tahminen 20–25 pF'ı oluşturuyor. Bunu çıkardığımızda folyo kapasitörün net değeri yaklaşık <strong>1–8 pF</strong> aralığında kalıyor.</p>
+
+  <div class="tech-box">
+    <h4>Sonuçlar</h4>
+    <div class="tech-row"><span class="comp">Silindirik (4,5 cm)</span><span class="detail">Multimetre: 0,006 nF ≈ 6 pF (hedef 6 pF)</span></div>
+    <div class="tech-row"><span class="comp">Paralel plaka (2,5 × 3 cm)</span><span class="detail">Osiloskop: τ = 2,88 µs → toplam 28,8 pF · net ≈ 1–8 pF</span></div>
+    <div class="tech-row"><span class="comp">Cihazlar</span><span class="detail">UNI-T UT89X · GW Instek MFG-2120MA · Rigol DS1052E</span></div>
+  </div>
+
+  <h3>Bu projeden aklımda kalanlar</h3>
+  <ul>
+    <li>Pikofarad seviyesinde ölçüm yaparken <strong>ölçüm düzeneğinin kendisi</strong> ölçülen şeyden büyük olabiliyor. Prob ve kablolar devrenin bir parçası.</li>
+    <li>Daha net bir sonuç için aynı ölçümü kapasitör takılı değilken de yapıp iki sonucu birbirinden çıkarmak gerekiyor; bir sonraki denemede bunu yapacağız.</li>
+    <li>Kitaptaki C = ε₀εᵣA/d formülünün neden "küçük alan, küçük kapasite" dediğini elle tutulur şekilde görmüş olduk.</li>
+  </ul>
+  <p>RC devresinin zaman sabitini ve kesim frekansını hesaplamak istersen <a href="../../../araclar/rc-filtre.html">RC filtre ve zaman sabiti</a> aracımı kullanabilirsin.</p>
