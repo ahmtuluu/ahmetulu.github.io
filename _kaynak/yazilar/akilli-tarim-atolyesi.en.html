@@ -1,0 +1,48 @@
+  <div class="blog-tag">Training · ÜNİDES</div>
+  <h1>A Smart Farm Station in 4 Days: A Hands-On ESP32, Camera and LoRa Workshop</h1>
+  <div class="blog-meta">Ahmet Ulu · November 2026</div>
+
+  <p>As part of ÜNİDES, we ran a <strong>4-day, hands-on "Smart Agriculture Workshop"</strong>. <strong>15 participants</strong> worked in <strong>5 teams</strong>, and each team was responsible for one field plot of the imaginary <strong>Yeşilvadi Cooperative</strong>. By the end of day four, data from all five plots was streaming live onto a single screen. Here I write about the workshop and the preparation behind it.</p>
+
+  <figure class="blog-figure"><img src="atolye.jpg" class="blog-img" alt="Smart Agriculture Workshop: a breadboard explanation on the projector, participants working at laptops" width="1600" height="1200" loading="eager" decoding="async"><figcaption>Day 1: we started by talking about which breadboard holes are connected inside</figcaption></figure>
+
+  <h3>Four days, four steps</h3>
+  <p>Each day added a layer on top of the previous one. The goal was to see how a station works from the sensor to the control center by building it piece by piece.</p>
+  <div class="days">
+    <div class="day"><span class="day-n">Day 1</span><h4>Listen to the Field</h4><p>Soil moisture, water temperature and weather readings with an ESP32. Building circuits on a breadboard and uploading code with the Arduino IDE.</p></div>
+    <div class="day"><span class="day-n">Day 2</span><h4>See the Field</h4><p>Face detection <strong>on the device</strong> with an ESP32-CAM: when someone enters the field, the station notices by itself.</p></div>
+    <div class="day"><span class="day-n">Day 3</span><h4>Go the Distance</h4><p>Sending soil moisture and camera data with <strong>LoRa</strong> (E22, 868 MHz) from a field with no Wi-Fi to kilometres away.</p></div>
+    <div class="day"><span class="day-n">Day 4</span><h4>Connect to the Center</h4><p>Data from all five plots on a Raspberry Pi control screen, live on the projector. When someone is spotted, the card turns red: <strong>"SOMEONE IS IN THE FIELD!"</strong></p></div>
+  </div>
+
+  <h3>My favourite detail: the photo stays in the field</h3>
+  <p>On day 2 the camera does not send the image to a server; <strong>the board itself</strong> decides whether there is a face, and only a "face detected" message leaves the device. That is better for privacy, and it is the only sensible option over a very low-bandwidth link like LoRa: a photo would take minutes, a decision is a few bytes.</p>
+
+  <h3>Behind the scenes: the hours before the workshop</h3>
+  <p>To make sure everything worked the first time, I built every team's circuit myself beforehand and <strong>spent hours debugging</strong>. Wiring, pins, power and module settings were checked one by one, and sensor readings and LoRa links were tested on the bench for every set.</p>
+  <div class="photo-grid">
+    <figure><img src="programlayici.jpg" class="blog-img" alt="Programming jig on perfboard with an ESP32-CAM, a USB-TTL adapter and an E22 LoRa module with antenna" width="880" height="1100" loading="lazy" decoding="async"><figcaption>The programming jig I built: camera and LoRa module on the same board</figcaption></figure>
+    <figure><img src="lora-testi.jpg" class="blog-img" alt="Bench test with two ESP32 boards, two E22 LoRa modules and a capacitive soil moisture sensor" width="880" height="1100" loading="lazy" decoding="async"><figcaption>LoRa test before the workshop: transmitter and receiver, with a soil moisture sensor</figcaption></figure>
+  </div>
+  <p>Wiring and programming each camera and LoRa module separately would have taken ages. So I built a jig on perfboard where I can <strong>plug modules in and out</strong> and program them through a USB-TTL adapter. Putting the ESP32-CAM into programming mode and the LoRa module into configuration mode both require changing the level of certain pins; instead of moving wires every time, I do it with a <strong>switch</strong> on the board. That way every module was prepared one after another without mistakes.</p>
+
+  <h3>What did the participants do?</h3>
+  <figure class="blog-figure narrow"><img src="uygulama.jpg" class="blog-img" alt="Checking the wiring of a breadboard circuit together with a participant during the workshop" width="880" height="1100" loading="lazy" decoding="async"><figcaption>Debugging was the most instructive part of the workshop</figcaption></figure>
+  <p>Instead of looking at a ready-made setup, everyone <strong>built their circuit by hand</strong> and <strong>uploaded the code themselves</strong>. When a sensor didn't read or a LoRa message didn't arrive, we tracked it down together as a team: wrong pin, loose wire, wrong baud rate? I think that is exactly where the real learning happens.</p>
+
+  <h3>Why this approach?</h3>
+  <ul>
+    <li><strong>From theory to practice:</strong> every concept became a working circuit on the table the same day.</li>
+    <li><strong>Teamwork:</strong> five teams built their own plots, and on the last day they all came together in one control center.</li>
+    <li><strong>Low-cost answers to real problems:</strong> with affordable parts like the ESP32, ESP32-CAM and LoRa modules you can build a system that monitors a field with no internet.</li>
+  </ul>
+
+  <div class="tech-box">
+    <h4>Workshop summary</h4>
+    <div class="tech-row"><span class="comp">Format</span><span class="detail">4 days · 15 participants · 5 teams</span></div>
+    <div class="tech-row"><span class="comp">Hardware</span><span class="detail">ESP32, ESP32-CAM, E22 LoRa (868 MHz), soil moisture and temperature sensors, Raspberry Pi</span></div>
+    <div class="tech-row"><span class="comp">Software</span><span class="detail">Arduino IDE, on-device face detection, control screen</span></div>
+    <div class="tech-row"><span class="comp">Scenario</span><span class="detail">Yeşilvadi Cooperative: one field plot per team</span></div>
+  </div>
+
+  <p>Thanks to everyone who took part and to my teammates who made it happen. The scenario draws on the real needs behind my <a href="water-analysis-system.html">smart agriculture projects</a>.</p>

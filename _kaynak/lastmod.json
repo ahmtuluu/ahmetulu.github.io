@@ -1,250 +1,258 @@
 {
 "araclar.html": [
-"8dbfdfb9642e003e879e1881fc8559f9",
-"2026-10-30"
+"0cca0ac72a17d27aeffc646d8298b8e0",
+"2026-11-26"
 ],
 "araclar/555-zamanlayici.html": [
-"284022c3a4de9e7e92ba1da5844518b3",
-"2026-10-30"
+"827384fe86e7b659d171dd7cf756e61d",
+"2026-11-26"
 ],
 "araclar/awg-kablo.html": [
-"853b2aefe03b855091af10efe5dabd3b",
-"2026-10-30"
+"cd56532965fc7f97ee4c18a3ce7eba0b",
+"2026-11-26"
 ],
 "araclar/ayarli-regulator.html": [
-"4e963f5d8513056c2fe7b0c42a48233a",
-"2026-10-30"
+"377acc7d64f91398dd77bbe02f7a8cd6",
+"2026-11-26"
 ],
 "araclar/buck-donusturucu.html": [
-"e753b87a79dfa96b30f3f3dbb8b7d8bd",
-"2026-10-30"
+"220a043ba2a9f94911972cb6d9dc05ee",
+"2026-11-26"
 ],
 "araclar/desibel.html": [
-"c44bab9c1754ac973f8e79f011cd0274",
-"2026-10-30"
+"227f37acd731e58e7bb0c151d18bf837",
+"2026-11-26"
 ],
 "araclar/direnc-renk-kodu.html": [
-"8a00758c3d805cae47568fe23f3c1770",
-"2026-10-30"
+"1eabb0c0f36e8c52687eed3a475b00ba",
+"2026-11-26"
 ],
 "araclar/gerilim-bolucu.html": [
-"da08edfbb66af6eeca02f831389e641c",
-"2026-10-30"
+"e180bf508a77a362f5b2cd85b148a6e4",
+"2026-11-26"
 ],
 "araclar/led-direnci.html": [
-"8f5b9f0fc00ace9b04b093bb78de8661",
-"2026-10-30"
+"0b1a96d5974c354d9ce474d9d61e8ef2",
+"2026-11-26"
 ],
 "araclar/ohm-kanunu.html": [
-"8b17afae6da69525dcee5a54156395be",
-"2026-10-30"
+"6787bcaf7de213b7ea0e22ca2ddd7a9d",
+"2026-11-26"
 ],
 "araclar/pcb-iz-genisligi.html": [
-"a7e5cc3b85ae7a55556d6542624b2201",
-"2026-10-30"
+"b819fe60b5338c2bdb6342f64d769a07",
+"2026-11-26"
 ],
 "araclar/pil-omru.html": [
-"0de677e4ab6bfe000f2530e8fee5a1d7",
-"2026-10-30"
+"a32a13f2e31d8ac5b39ecebdb4592a9d",
+"2026-11-26"
 ],
 "araclar/rc-filtre.html": [
-"393a1f2575d477512a4c3026c932524d",
-"2026-10-30"
+"fb7ac58ceb33aa7c4e435ef9e4ea250f",
+"2026-11-26"
 ],
 "araclar/seri-paralel.html": [
-"607d7a7ab4c4a06ea7aa74d567f20a72",
-"2026-10-30"
+"f13eda9ecf36fdde42a112f194d76595",
+"2026-11-26"
 ],
 "araclar/smd-kod-cozucu.html": [
-"ba647819be5db3bd80994aea95108fa9",
-"2026-10-30"
+"ead7b7fad8e787392d7fc62c9f313e11",
+"2026-11-26"
 ],
 "egitim.html": [
-"5cfaff19e9c6ab56ccda69deac76c06c",
-"2026-10-30"
+"9c633a51db4dacedfaa072770c0df422",
+"2026-11-26"
 ],
 "en/about.html": [
-"70a664ab6a0551be0ebc1de0e78d8773",
-"2026-11-09"
+"3e677f988b7f467614c98bffb43368d1",
+"2026-11-26"
 ],
 "en/blog.html": [
-"f10f2943ea6bc9ba04402ad1a04c350d",
-"2026-11-09"
+"fbcfb55f6cd6408bd602ebb39bf5894e",
+"2026-11-26"
 ],
 "en/blog/adjustable-power-supply.html": [
-"f8f3605d22236ab2206cadece930920d",
-"2026-11-09"
+"48c272bcd349fc8f7593190c8e314f59",
+"2026-11-26"
 ],
 "en/blog/class-d-amplifier-lc-filter.html": [
-"0c7994116bfb3bdb3e2629d9a615f870",
-"2026-11-09"
+"703deefedca529e8584ab701a4e3ce52",
+"2026-11-26"
 ],
 "en/blog/ev-charging-data-infrastructure.html": [
-"d230a96f925eca735d7662d73fe0802b",
-"2026-11-09"
+"16fb7812348a6f0cc9ed533da8d9b75e",
+"2026-11-26"
 ],
 "en/blog/homemade-capacitor-measurement.html": [
-"f1a22d9b2d04ec4449f270548ffeaf2d",
-"2026-11-09"
+"b4f363a6bfa5f3a15456d6181cd82fff",
+"2026-11-26"
 ],
 "en/blog/kicad-pcb-design.html": [
-"c00003405893bdfa139f0df8d0b722b1",
-"2026-11-09"
+"4633701d538b2cc1c1567b8888387647",
+"2026-11-26"
 ],
 "en/blog/mustech-agro-website.html": [
-"03688596becc49e31b89cf3d93002e45",
-"2026-11-09"
+"d058cd7d2c90d34313bb6f910ea167a7",
+"2026-11-26"
+],
+"en/blog/smart-agriculture-workshop.html": [
+"987c33dc38a00d3ab1b1a4bf9a143b15",
+"2026-11-26"
 ],
 "en/blog/stm32-01-button-debounce.html": [
-"151432994d630cecfe243fb3d0af45c5",
-"2026-11-09"
+"e720f7c91014e349c2c6f11566ad0b6a",
+"2026-11-26"
 ],
 "en/blog/water-analysis-system.html": [
-"73d34210b69e5acac12170eb619c4a7e",
-"2026-11-09"
+"c728a4eb56ef3646e60475f29c490135",
+"2026-11-26"
 ],
 "en/contact.html": [
-"1755efa1bf19ba5fcb3228d8403560c1",
-"2026-10-30"
+"2274a6538b6d748569d0b21fa8790f3a",
+"2026-11-26"
 ],
 "en/education.html": [
-"f7cebd16aab9229cdd7e38b683398a6d",
-"2026-10-30"
+"e28e3276641d62719f208d2d916c2c21",
+"2026-11-26"
 ],
 "en/index.html": [
-"c713987d1ac18d2b7b0122115ca8cc55",
+"f6ffffaefbb88b7e42acd9ac6aa4eca8",
 "2026-11-26"
 ],
 "en/pcb-design-service.html": [
-"44b7e064ff8c5468798f46319fc7d344",
-"2026-11-09"
+"4440a9efa62f25eb45f217e999879f89",
+"2026-11-26"
 ],
 "en/projects.html": [
-"90210f61dc18df10e8fd3ed1b22a262c",
-"2026-11-09"
+"a26a9d3683e99f717ce627d72724734d",
+"2026-11-26"
 ],
 "en/stm32-roadmap.html": [
-"05563a12cfa2f75048ead3a38d34f17d",
-"2026-10-30"
+"b75cb9c8580cbcb97279bb1b5297d595",
+"2026-11-26"
 ],
 "en/tools.html": [
-"b811333d5539164b10b1c84ecfb897e9",
-"2026-10-30"
+"f19ea84151aea4738978073cfb01ed7a",
+"2026-11-26"
 ],
 "en/tools/555-timer.html": [
-"d227be6f81dc18a3859d89b2088020ae",
-"2026-10-30"
+"4e0bcecf8221d561cad76d5eaa536d74",
+"2026-11-26"
 ],
 "en/tools/adjustable-regulator.html": [
-"9e1c0675aafb5c6fd6fc353b0da80b14",
-"2026-10-30"
+"e709ec916477e3f7e8d41f319112ddcb",
+"2026-11-26"
 ],
 "en/tools/awg-wire.html": [
-"ad26196494eb4805fc4b9fcaef942261",
-"2026-10-30"
+"32f66fe97952679130718785bfbd9221",
+"2026-11-26"
 ],
 "en/tools/battery-life.html": [
-"6947bf8b9abeab2e851916d95481cf85",
-"2026-10-30"
+"812707d8b45bf08b1264a519b376ad81",
+"2026-11-26"
 ],
 "en/tools/buck-converter.html": [
-"80c1f5075bec459405c8a9b0e20d3d12",
-"2026-10-30"
+"2153cebfdf4b443d206a86808aa5d4e2",
+"2026-11-26"
 ],
 "en/tools/decibel.html": [
-"e1ba1b22873e9632a42ac221e507a240",
-"2026-10-30"
+"fb58dae0be3afcaa2d2c4efb92feef7d",
+"2026-11-26"
 ],
 "en/tools/led-resistor.html": [
-"9eb98c8bf294ddcda982cb875f53191e",
-"2026-10-30"
+"228368c59c51c20b928f611523331ad9",
+"2026-11-26"
 ],
 "en/tools/ohms-law.html": [
-"4ede4f9c2476ccae2609f768e39cf522",
-"2026-10-30"
+"87817d60dd5e16012ace1bb01172f76c",
+"2026-11-26"
 ],
 "en/tools/pcb-trace-width.html": [
-"76fe37bde2797fc43892d159ab1f7bc8",
-"2026-10-30"
+"22a61c23b3bd90e951a31240c75c1f0a",
+"2026-11-26"
 ],
 "en/tools/rc-filter.html": [
-"b82cfb059360b53f858ff2fbc049da0f",
-"2026-10-30"
+"995ae7ed38a6445cb520a67ec24734b6",
+"2026-11-26"
 ],
 "en/tools/resistor-color-code.html": [
-"1ab13ac2da98cae8f54a1e8767653295",
-"2026-10-30"
+"d7e726542230c621b5f2291afc0e2fc5",
+"2026-11-26"
 ],
 "en/tools/series-parallel.html": [
-"0bfd62472651eaae0da1502291f346d2",
-"2026-10-30"
+"7c734d202a90267d6af8ee0d5ac1ec80",
+"2026-11-26"
 ],
 "en/tools/smd-code.html": [
-"694ad296a99bebeaa145e945054e1a2b",
-"2026-10-30"
+"1eec00d615f0a9a858d614f3224b550d",
+"2026-11-26"
 ],
 "en/tools/voltage-divider.html": [
-"e11a88d85df9ca47683b18495b13b4f2",
-"2026-10-30"
+"efcb161d0c28bbd78a8266bfcaae0033",
+"2026-11-26"
 ],
 "hakkimda.html": [
-"7f81426ef64d818ec09c78d074d332e2",
-"2026-11-09"
+"3bd394fd529a39710d2c29143d48bc14",
+"2026-11-26"
 ],
 "iletisim.html": [
-"c4d866a51919ff45b59101b7e6b1c392",
-"2026-10-30"
+"e0456f42437ce725e4763ab437181e7d",
+"2026-11-26"
 ],
 "index.html": [
-"55a443550bf78156bafcae197f4b1f6c",
+"2eb528ee3b4c90942aeea7baacc23491",
 "2026-11-26"
 ],
 "pcb-tasarim-hizmeti.html": [
-"09515be5c1a6a8f1512c6d5153a35926",
-"2026-11-09"
+"40139507591335e0ef7fcefe0a43c9a4",
+"2026-11-26"
 ],
 "projeler.html": [
-"aa9d3c46420df11b73457f5e62f0a0e3",
-"2026-11-09"
+"bb18b929f389ad0c4078b6645c3b1cfe",
+"2026-11-26"
 ],
 "stm32-yol-haritasi.html": [
-"9d17790142c700a6f41dd6ecc93bf38f",
-"2026-10-30"
+"d127280e550b781f9b4e2509bfdafe26",
+"2026-11-26"
 ],
 "yazilar.html": [
-"ffe02192791c188ffbc2ce6de2c40892",
-"2026-11-09"
+"ca475f6eca0d3a7e10af717ac736e7cc",
+"2026-11-26"
 ],
 "yazilar/akilli-tarim/su-analizi.html": [
-"6cb288172f43a97bfccdc8221aca6af7",
-"2026-11-09"
+"45b556a5fd010166c8b929e013ec1bec",
+"2026-11-26"
+],
+"yazilar/atolye/akilli-tarim-atolyesi.html": [
+"bc5f1ee1abdad827e9f10a4b585c8d05",
+"2026-11-26"
 ],
 "yazilar/class-d/class-d-amplifikator-lc-filtre.html": [
-"a889646e68f554ec93147b450fecfa93",
-"2026-11-09"
+"11eb0774a2af2f6d50bd1f53d63c1825",
+"2026-11-26"
 ],
 "yazilar/ev-sarj/ev-sarj-altyapi.html": [
-"9507ed2994dd65ad730c1edd37019ad4",
-"2026-11-09"
+"7bf1f4d49f06997716bf5fe13999ec45",
+"2026-11-26"
 ],
 "yazilar/mustech-web/mustech-agro-web-sitesi.html": [
-"5f9d1eaeae5809b8706d4329a4192b62",
-"2026-11-09"
+"4b9f63ca7c8969ae5b7d3a5718a5672d",
+"2026-11-26"
 ],
 "yazilar/pcb-tasarim/kicad-pcb-tasarimlari.html": [
-"23c49d499c930f89cc7370b138452234",
-"2026-11-09"
+"988cd1dee4f5934ee15bb2ed8f8f7f82",
+"2026-11-26"
 ],
 "yazilar/pratik-projeler/guc-kaynagi/guc-kaynagi.html": [
-"0f0776c49e191d2edeb0fd62ef0c935a",
-"2026-11-09"
+"f760a18ff575b965ab8c4d370553607e",
+"2026-11-26"
 ],
 "yazilar/pratik-projeler/kapasitor/kapasitor-yapimi-ve-olcumu.html": [
-"e52943f4be7ce8ead4df9fde6e262035",
-"2026-11-01"
+"67b884c80d014233983b2bcfc502e8c5",
+"2026-11-26"
 ],
 "yazilar/stm32/01-buton-debounce.html": [
-"4b7d4715e8b17fc5866b411c397184c8",
-"2026-11-09"
+"921dfc34a3da8716026dc085b11268f0",
+"2026-11-26"
 ]
 }

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Smart Agriculture Workshop: 4 Days of Hands-On ESP32, ESP32-CAM and LoRa — Ahmet Ulu</title>
+<meta name="description" content="Our 4-day Smart Agriculture Workshop under ÜNİDES: 15 participants, 5 teams; sensor readings with ESP32, on-device face detection with ESP32-CAM, long range with LoRa and a Raspberry Pi control screen.">
+<meta name="author" content="Ahmet Ulu">
+<meta name="theme-color" content="#0a0f1c">
+<link rel="canonical" href="https://ahmetulu.com.tr/en/blog/smart-agriculture-workshop.html">
+<link rel="alternate" hreflang="tr" href="https://ahmetulu.com.tr/yazilar/atolye/akilli-tarim-atolyesi.html">
+<link rel="alternate" hreflang="en" href="https://ahmetulu.com.tr/en/blog/smart-agriculture-workshop.html">
+<link rel="alternate" hreflang="x-default" href="https://ahmetulu.com.tr/yazilar/atolye/akilli-tarim-atolyesi.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:site_name" content="Ahmet Ulu">
+<meta property="og:title" content="Smart Agriculture Workshop: 4 Days of Hands-On ESP32, ESP32-CAM and LoRa — Ahmet Ulu">
+<meta property="og:description" content="Our 4-day Smart Agriculture Workshop under ÜNİDES: 15 participants, 5 teams; sensor readings with ESP32, on-device face detection with ESP32-CAM, long range with LoRa and a Raspberry Pi control screen.">
+<meta property="og:url" content="https://ahmetulu.com.tr/en/blog/smart-agriculture-workshop.html">
+<meta property="og:image" content="https://ahmetulu.com.tr/assets/img/kapak/akilli-tarim-atolyesi.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/style.css?v=dce973d7">
+<script>document.documentElement.classList.add('js')</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "A Smart Farm Station in 4 Days: Hands-On Workshop", "description": "Our 4-day Smart Agriculture Workshop under ÜNİDES: 15 participants, 5 teams; sensor readings with ESP32, on-device face detection with ESP32-CAM, long range with LoRa and a Raspberry Pi control screen.", "image": "https://ahmetulu.com.tr/assets/img/kapak/akilli-tarim-atolyesi.jpg", "datePublished": "2026-11-01", "dateModified": "2026-11-01", "inLanguage": "en", "mainEntityOfPage": "https://ahmetulu.com.tr/en/blog/smart-agriculture-workshop.html", "author": {"@type": "Person", "name": "Ahmet Ulu", "url": "https://ahmetulu.com.tr/"}, "keywords": "smart agriculture workshop, ESP32 training, ESP32-CAM face detection, LoRa E22, Raspberry Pi, ÜNİDES, hands-on workshop"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Ahmet Ulu", "item": "https://ahmetulu.com.tr/en/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://ahmetulu.com.tr/en/blog.html"}, {"@type": "ListItem", "position": 3, "name": "A Smart Farm Station in 4 Days: Hands-On Workshop", "item": "https://ahmetulu.com.tr/en/blog/smart-agriculture-workshop.html"}]}]}</script>
+</head>
+<body>
+<a class="skip-link" href="#icerik">Skip to content</a>
+<header class="site-nav">
+  <a href="../../en/index.html" class="nav-logo"><span class="nav-logo-mark" aria-hidden="true">A</span>Ahmet Ulu</a>
+  <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="menu"><span></span></button>
+  <ul class="nav-links" id="menu">
+    <li><a href="../../en/about.html">About</a></li>
+    <li><a href="../../en/education.html">Education</a></li>
+    <li><a href="../../en/projects.html">Projects</a></li>
+    <li><a href="../../en/blog.html" aria-current="page">Blog</a></li>
+    <li><a href="../../en/tools.html">Tools</a></li>
+    <li><a href="../../en/contact.html">Contact</a></li>
+    <li class="nav-lang"><a href="../../yazilar/atolye/akilli-tarim-atolyesi.html" hreflang="tr" lang="tr" aria-label="Türkçe">TR</a></li>
+  </ul>
+</header>
+<div class="read-progress" aria-hidden="true"><span></span></div>
+<main id="icerik">
+<article class="wrap-narrow article">
+  <a href="../../en/blog.html" class="back-link">← All posts</a>
+  <div class="blog-tag">Training · ÜNİDES</div>
+  <h1>A Smart Farm Station in 4 Days: A Hands-On ESP32, Camera and LoRa Workshop</h1>
+  <div class="blog-meta">Ahmet Ulu · November 2026 · 4 min read</div>
+  <details class="toc">
+    <summary>Contents</summary>
+    <ol><li><a href="#four-days-four-steps">Four days, four steps</a></li><li><a href="#my-favourite-detail-the-photo-stays-in-the-field">My favourite detail: the photo stays in the field</a></li><li><a href="#behind-the-scenes-the-hours-before-the-workshop">Behind the scenes: the hours before the workshop</a></li><li><a href="#what-did-the-participants-do">What did the participants do?</a></li><li><a href="#why-this-approach">Why this approach?</a></li></ol>
+  </details>
+
+  <p>As part of ÜNİDES, we ran a <strong>4-day, hands-on "Smart Agriculture Workshop"</strong>. <strong>15 participants</strong> worked in <strong>5 teams</strong>, and each team was responsible for one field plot of the imaginary <strong>Yeşilvadi Cooperative</strong>. By the end of day four, data from all five plots was streaming live onto a single screen. Here I write about the workshop and the preparation behind it.</p>
+
+  <figure class="blog-figure"><img src="../../yazilar/atolye/atolye.jpg" class="blog-img" alt="Smart Agriculture Workshop: a breadboard explanation on the projector, participants working at laptops" width="1600" height="1200" loading="eager" decoding="async"><figcaption>Day 1: we started by talking about which breadboard holes are connected inside</figcaption></figure>
+
+  <h3 id="four-days-four-steps">Four days, four steps</h3>
+  <p>Each day added a layer on top of the previous one. The goal was to see how a station works from the sensor to the control center by building it piece by piece.</p>
+  <div class="days">
+    <div class="day"><span class="day-n">Day 1</span><h4>Listen to the Field</h4><p>Soil moisture, water temperature and weather readings with an ESP32. Building circuits on a breadboard and uploading code with the Arduino IDE.</p></div>
+    <div class="day"><span class="day-n">Day 2</span><h4>See the Field</h4><p>Face detection <strong>on the device</strong> with an ESP32-CAM: when someone enters the field, the station notices by itself.</p></div>
+    <div class="day"><span class="day-n">Day 3</span><h4>Go the Distance</h4><p>Sending soil moisture and camera data with <strong>LoRa</strong> (E22, 868 MHz) from a field with no Wi-Fi to kilometres away.</p></div>
+    <div class="day"><span class="day-n">Day 4</span><h4>Connect to the Center</h4><p>Data from all five plots on a Raspberry Pi control screen, live on the projector. When someone is spotted, the card turns red: <strong>"SOMEONE IS IN THE FIELD!"</strong></p></div>
+  </div>
+
+  <h3 id="my-favourite-detail-the-photo-stays-in-the-field">My favourite detail: the photo stays in the field</h3>
+  <p>On day 2 the camera does not send the image to a server; <strong>the board itself</strong> decides whether there is a face, and only a "face detected" message leaves the device. That is better for privacy, and it is the only sensible option over a very low-bandwidth link like LoRa: a photo would take minutes, a decision is a few bytes.</p>
+
+  <h3 id="behind-the-scenes-the-hours-before-the-workshop">Behind the scenes: the hours before the workshop</h3>
+  <p>To make sure everything worked the first time, I built every team's circuit myself beforehand and <strong>spent hours debugging</strong>. Wiring, pins, power and module settings were checked one by one, and sensor readings and LoRa links were tested on the bench for every set.</p>
+  <div class="photo-grid">
+    <figure><img src="../../yazilar/atolye/programlayici.jpg" class="blog-img" alt="Programming jig on perfboard with an ESP32-CAM, a USB-TTL adapter and an E22 LoRa module with antenna" width="880" height="1100" loading="lazy" decoding="async"><figcaption>The programming jig I built: camera and LoRa module on the same board</figcaption></figure>
+    <figure><img src="../../yazilar/atolye/lora-testi.jpg" class="blog-img" alt="Bench test with two ESP32 boards, two E22 LoRa modules and a capacitive soil moisture sensor" width="880" height="1100" loading="lazy" decoding="async"><figcaption>LoRa test before the workshop: transmitter and receiver, with a soil moisture sensor</figcaption></figure>
+  </div>
+  <p>Wiring and programming each camera and LoRa module separately would have taken ages. So I built a jig on perfboard where I can <strong>plug modules in and out</strong> and program them through a USB-TTL adapter. Putting the ESP32-CAM into programming mode and the LoRa module into configuration mode both require changing the level of certain pins; instead of moving wires every time, I do it with a <strong>switch</strong> on the board. That way every module was prepared one after another without mistakes.</p>
+
+  <h3 id="what-did-the-participants-do">What did the participants do?</h3>
+  <figure class="blog-figure narrow"><img src="../../yazilar/atolye/uygulama.jpg" class="blog-img" alt="Checking the wiring of a breadboard circuit together with a participant during the workshop" width="880" height="1100" loading="lazy" decoding="async"><figcaption>Debugging was the most instructive part of the workshop</figcaption></figure>
+  <p>Instead of looking at a ready-made setup, everyone <strong>built their circuit by hand</strong> and <strong>uploaded the code themselves</strong>. When a sensor didn't read or a LoRa message didn't arrive, we tracked it down together as a team: wrong pin, loose wire, wrong baud rate? I think that is exactly where the real learning happens.</p>
+
+  <h3 id="why-this-approach">Why this approach?</h3>
+  <ul>
+    <li><strong>From theory to practice:</strong> every concept became a working circuit on the table the same day.</li>
+    <li><strong>Teamwork:</strong> five teams built their own plots, and on the last day they all came together in one control center.</li>
+    <li><strong>Low-cost answers to real problems:</strong> with affordable parts like the ESP32, ESP32-CAM and LoRa modules you can build a system that monitors a field with no internet.</li>
+  </ul>
+
+  <div class="tech-box">
+    <h4>Workshop summary</h4>
+    <div class="tech-row"><span class="comp">Format</span><span class="detail">4 days · 15 participants · 5 teams</span></div>
+    <div class="tech-row"><span class="comp">Hardware</span><span class="detail">ESP32, ESP32-CAM, E22 LoRa (868 MHz), soil moisture and temperature sensors, Raspberry Pi</span></div>
+    <div class="tech-row"><span class="comp">Software</span><span class="detail">Arduino IDE, on-device face detection, control screen</span></div>
+    <div class="tech-row"><span class="comp">Scenario</span><span class="detail">Yeşilvadi Cooperative: one field plot per team</span></div>
+  </div>
+
+  <p>Thanks to everyone who took part and to my teammates who made it happen. The scenario draws on the real needs behind my <a href="water-analysis-system.html">smart agriculture projects</a>.</p>
+
+  <div class="share">
+    <span class="share-label">Share</span>
+    <a class="share-btn" href="https://www.linkedin.com/sharing/share-offsite/?url=https%3A//ahmetulu.com.tr/en/blog/smart-agriculture-workshop.html" target="_blank" rel="noopener">LinkedIn</a>
+    <a class="share-btn" href="https://twitter.com/intent/tweet?url=https%3A//ahmetulu.com.tr/en/blog/smart-agriculture-workshop.html&amp;text=A%20Smart%20Farm%20Station%20in%204%20Days%3A%20Hands-On%20Workshop" target="_blank" rel="noopener">X</a>
+    <a class="share-btn" href="https://wa.me/?text=A%20Smart%20Farm%20Station%20in%204%20Days%3A%20Hands-On%20Workshop%20https%3A//ahmetulu.com.tr/en/blog/smart-agriculture-workshop.html" target="_blank" rel="noopener">WhatsApp</a>
+    <button class="share-btn" type="button" data-copy="https://ahmetulu.com.tr/en/blog/smart-agriculture-workshop.html" data-copied="Copied ✓">Copy link</button>
+  </div>
+
+  <aside class="author">
+    <div class="mono sm" aria-hidden="true"><span>AU</span></div>
+    <div>
+      <div class="author-name">Ahmet Ulu</div>
+      <p>Electrical and electronics engineering student at Abdullah Gül University; embedded systems developer at MUSTECH, AGÜ rocket team member and freelance PCB designer.</p>
+      <div class="author-links"><a href="../../en/about.html">About me →</a><a href="https://www.linkedin.com/in/ahmet-ulu-16099832b/" target="_blank" rel="noopener">LinkedIn</a><a href="https://github.com/ahmtuluu" target="_blank" rel="noopener">GitHub</a></div>
+    </div>
+  </aside>
+
+  <nav class="post-nav" aria-label="More posts">
+    <div class="post-nav-title">More posts</div>
+<a href="../../en/blog/homemade-capacitor-measurement.html" class="post-item" data-filter-item data-tags="Practical Projects">
+  <img class="post-thumb" src="../../assets/img/kapak/kapasitor.jpg" alt="" width="96" height="72" loading="lazy" decoding="async">
+  <div class="post-info"><div class="post-kicker">Course project · Electricity and Magnetism</div><div class="post-title">We Built Our Own Capacitors: Measuring pF from Foil and Wire</div><div class="post-date">November 2026 · 3 min read</div></div>
+  <span class="post-arrow" aria-hidden="true">→</span>
+</a>
+<a href="../../en/blog/class-d-amplifier-lc-filter.html" class="post-item" data-filter-item data-tags="Hardware Designs">
+  <img class="post-thumb" src="../../assets/img/kapak/class-d.jpg" alt="" width="96" height="72" loading="lazy" decoding="async">
+  <div class="post-info"><div class="post-kicker">PCB Design · Audio electronics</div><div class="post-title">EMI in Class D Amplifiers and an LC Output Filter</div><div class="post-date">October 2026 · 4 min read</div></div>
+  <span class="post-arrow" aria-hidden="true">→</span>
+</a>
+<a href="../../en/blog/stm32-01-button-debounce.html" class="post-item" data-filter-item data-tags="My STM32 Roadmap">
+  <img class="post-thumb" src="../../assets/img/kapak/stm32-01.jpg" alt="" width="96" height="72" loading="lazy" decoding="async">
+  <div class="post-info"><div class="post-kicker">My STM32 Roadmap · Part 1</div><div class="post-title">Reading a Button and Debouncing on the STM32F407</div><div class="post-date">October 2026 · 10 min read</div></div>
+  <span class="post-arrow" aria-hidden="true">→</span>
+</a>
+<a href="../../en/blog/mustech-agro-website.html" class="post-item" data-filter-item data-tags="Web Projects">
+  <img class="post-thumb" src="../../assets/img/kapak/mustech-web.jpg" alt="" width="96" height="72" loading="lazy" decoding="async">
+  <div class="post-info"><div class="post-kicker">Web Design · MUSTECH</div><div class="post-title">The MUSTECH Agro Website</div><div class="post-date">October 2026 · 4 min read</div></div>
+  <span class="post-arrow" aria-hidden="true">→</span>
+</a>
+<a href="../../en/blog/kicad-pcb-design.html" class="post-item" data-filter-item data-tags="PCB Designs">
+  <img class="post-thumb" src="../../assets/img/kapak/pcb-tasarim.jpg" alt="" width="96" height="72" loading="lazy" decoding="async">
+  <div class="post-info"><div class="post-kicker">PCB Design · Freelance</div><div class="post-title">PCB Design with KiCad: Boards I Designed for Clients</div><div class="post-date">October 2026 · 6 min read</div></div>
+  <span class="post-arrow" aria-hidden="true">→</span>
+</a>
+<a href="../../en/blog/adjustable-power-supply.html" class="post-item" data-filter-item data-tags="Practical Projects">
+  <img class="post-thumb" src="../../assets/img/kapak/guc-kaynagi.jpg" alt="" width="96" height="72" loading="lazy" decoding="async">
+  <div class="post-info"><div class="post-kicker">Practical Project</div><div class="post-title">12V DC Adjustable Power Supply — LM2596 Mod</div><div class="post-date">April 2026 · 3 min read</div></div>
+  <span class="post-arrow" aria-hidden="true">→</span>
+</a>
+<a href="../../en/blog/ev-charging-data-infrastructure.html" class="post-item" data-filter-item data-tags="EV Charging Station Optimization">
+  <img class="post-thumb" src="../../assets/img/kapak/ev-sarj.jpg" alt="" width="96" height="72" loading="lazy" decoding="async">
+  <div class="post-info"><div class="post-kicker">EV Charging · Step 1</div><div class="post-title">Raspberry Pi and the Data Infrastructure</div><div class="post-date">April 2026 · 2 min read</div></div>
+  <span class="post-arrow" aria-hidden="true">→</span>
+</a>
+<a href="../../en/blog/water-analysis-system.html" class="post-item" data-filter-item data-tags="Smart Agriculture System">
+  <img class="post-thumb" src="../../assets/img/kapak/akilli-tarim.jpg" alt="" width="96" height="72" loading="lazy" decoding="async">
+  <div class="post-info"><div class="post-kicker">Smart Agriculture · Step 1</div><div class="post-title">Water Analysis System</div><div class="post-date">March 2026 · 6 min read</div></div>
+  <span class="post-arrow" aria-hidden="true">→</span>
+</a>
+  </nav>
+</article>
+</main>
+<footer class="site-footer">
+  <nav class="wrap footer-tools" aria-label="Popular calculators"><a class="ft-k" href="../../en/tools.html">Calculators</a><a href="../../en/tools/resistor-color-code.html">Resistor color code</a><a href="../../en/tools/led-resistor.html">LED resistor</a><a href="../../en/tools/ohms-law.html">Ohm&#x27;s law</a><a href="../../en/tools/smd-code.html">SMD code decoder</a><a href="../../en/tools/voltage-divider.html">Voltage divider</a><a href="../../en/tools/pcb-trace-width.html">PCB trace width</a><a href="../../en/tools/awg-wire.html">AWG ↔ mm²</a><a href="../../en/tools/555-timer.html">555 timer</a></nav>
+  <div class="wrap">
+    <div class="footer-copy">© 2026 Ahmet Ulu · Kayseri</div>
+    <div class="footer-social">
+      <a href="https://github.com/ahmtuluu" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/ahmet-ulu-16099832b/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://bionluk.com/ahmetuluu" target="_blank" rel="noopener">Bionluk</a>
+      <a href="mailto:ahulu2006@gmail.com">Email</a>
+    </div>
+  </div>
+</footer>
+<dialog class="cv-dialog" id="cvDialog" aria-labelledby="cvDlgTitle">
+  <div class="cv-dlg-inner">
+    <div class="cv-dlg-head"><div><h2 id="cvDlgTitle">Download my CV</h2><p>Which language do you need? Both are one page and up to date (November 2026).</p></div><button type="button" class="cv-close" data-cv-close aria-label="Close">×</button></div>
+    <div class="cv-opts"><div class="cv-opt is-first"><a class="cv-prev" href="../../assets/ahmet-ulu-cv.pdf" target="_blank" rel="noopener" hreflang="en" aria-label="English CV — preview"><img src="../../assets/img/cv/cv-en.jpg" alt="" width="520" height="322" loading="lazy" decoding="async"><span class="cv-code">EN</span></a><div class="cv-opt-body"><div class="cv-opt-head"><span class="cv-lang">English</span><span class="cv-rec">This page</span></div><div class="cv-sub">For international applications</div><div class="cv-meta">1 page · PDF · 56 KB</div><div class="cv-actions"><a class="btn btn-primary cv-dl" href="../../assets/ahmet-ulu-cv.pdf" download="Ahmet_Ulu_CV_EN.pdf" hreflang="en"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>Download</a><a class="cv-view" href="../../assets/ahmet-ulu-cv.pdf" target="_blank" rel="noopener" hreflang="en">Preview ↗</a></div></div></div><div class="cv-opt"><a class="cv-prev" href="../../assets/ahmet-ulu-cv-tr.pdf" target="_blank" rel="noopener" hreflang="tr" aria-label="Türkçe CV — preview"><img src="../../assets/img/cv/cv-tr.jpg" alt="" width="520" height="322" loading="lazy" decoding="async"><span class="cv-code">TR</span></a><div class="cv-opt-body"><div class="cv-opt-head"><span class="cv-lang">Türkçe</span></div><div class="cv-sub">For companies in Türkiye</div><div class="cv-meta">1 page · PDF · 58 KB</div><div class="cv-actions"><a class="btn btn-ghost cv-dl" href="../../assets/ahmet-ulu-cv-tr.pdf" download="Ahmet_Ulu_CV_TR.pdf" hreflang="tr"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 20h14"/></svg>Download</a><a class="cv-view" href="../../assets/ahmet-ulu-cv-tr.pdf" target="_blank" rel="noopener" hreflang="tr">Preview ↗</a></div></div></div></div>
+    <p class="cv-note">My phone number is left out of the web version for privacy; feel free to ask for it by email.</p>
+  </div>
+</dialog>
+<script src="../../assets/js/main.js?v=d6a01248" defer></script>
+</body>
+</html>

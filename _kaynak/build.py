@@ -102,6 +102,7 @@ MONTHS = {'tr': ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz
 # ---------------------------------------------------------------- içerik
 GROUPS = [  # yazılar sayfasındaki gruplar (sıra önemli)
  dict(key='stm32', tr=('STM32 Yol Haritam', 'STM32F407\'yi register seviyesinde, bölüm bölüm öğreniyorum'), en=('My STM32 Roadmap', 'Learning the STM32F407 at register level, part by part')),
+ dict(key='atolye', tr=('Eğitimler ve Atölyeler', 'Verdiğim eğitimler ve düzenlediğimiz uygulamalı atölyeler'), en=('Training and Workshops', 'Trainings I gave and hands-on workshops we ran')),
  dict(key='donanim', tr=('Donanım Tasarımları', 'Bir problemden yola çıkıp tasarladığım kendi kartlarım'), en=('Hardware Designs', 'My own boards, each starting from a real problem')),
  dict(key='web', tr=('Web Projeleri', 'Tasarlayıp kodladığım siteler'), en=('Web Projects', 'Websites I designed and built')),
  dict(key='pcb', tr=('PCB Tasarımları', 'Bionluk üzerinden müşteriler için yaptığım tasarımlar'), en=('PCB Designs', 'Designs I made for clients through Bionluk')),
@@ -111,6 +112,15 @@ GROUPS = [  # yazılar sayfasındaki gruplar (sıra önemli)
 ]
 
 POSTS = [  # en yeni en üstte
+ dict(slug='akilli-tarim-atolyesi', group='atolye', date=(2026, 11),
+      tr_url='yazilar/atolye/akilli-tarim-atolyesi.html', en_url='en/blog/smart-agriculture-workshop.html',
+      img_dir='yazilar/atolye/', thumb='assets/img/kapak/akilli-tarim-atolyesi.jpg',
+      keywords={'tr': ['akıllı tarım atölyesi', 'ESP32 eğitimi', 'ESP32-CAM yüz algılama', 'LoRa E22', 'Raspberry Pi', 'ÜNİDES', 'uygulamalı eğitim'],
+                'en': ['smart agriculture workshop', 'ESP32 training', 'ESP32-CAM face detection', 'LoRa E22', 'Raspberry Pi', 'ÜNİDES', 'hands-on workshop']},
+      tr=dict(kicker='Eğitim · ÜNİDES', title='4 Günde Akıllı Tarım İstasyonu: Uygulamalı Atölye', page_title='Akıllı Tarım Atölyesi: ESP32, ESP32-CAM ve LoRa ile 4 Günlük Uygulamalı Eğitim',
+              desc='ÜNİDES kapsamında düzenlediğimiz 4 günlük Akıllı Tarım Atölyesi: 15 katılımcı, 5 takım; ESP32 ile sensör ölçümü, ESP32-CAM ile cihaz üzerinde yüz algılama, LoRa ile uzun mesafe ve Raspberry Pi merkez ekranı.'),
+      en=dict(kicker='Training · ÜNİDES', title='A Smart Farm Station in 4 Days: Hands-On Workshop', page_title='Smart Agriculture Workshop: 4 Days of Hands-On ESP32, ESP32-CAM and LoRa',
+              desc='Our 4-day Smart Agriculture Workshop under ÜNİDES: 15 participants, 5 teams; sensor readings with ESP32, on-device face detection with ESP32-CAM, long range with LoRa and a Raspberry Pi control screen.')),
  dict(slug='kapasitor', group='pratik', date=(2026, 11),
       tr_url='yazilar/pratik-projeler/kapasitor/kapasitor-yapimi-ve-olcumu.html', en_url='en/blog/homemade-capacitor-measurement.html',
       img_dir='yazilar/pratik-projeler/kapasitor/', thumb='assets/img/kapak/kapasitor.jpg',
@@ -317,7 +327,7 @@ CV_META = {
     'tr': dict(name='Türkçe', code='TR', file='Ahmet_Ulu_CV_TR.pdf', img='assets/img/cv/cv-tr.jpg'),
     'en': dict(name='English', code='EN', file='Ahmet_Ulu_CV_EN.pdf', img='assets/img/cv/cv-en.jpg'),
 }
-CV_UPDATED = {'tr': 'Ekim 2026', 'en': 'October 2026'}
+CV_UPDATED = {'tr': 'Kasım 2026', 'en': 'November 2026'}
 
 def cv_options(lang, rel):
     """İki dilli CV kartları (pencerede ve Hakkımda sayfasında ortak)."""
@@ -981,7 +991,9 @@ ABOUT = {
           "<strong>Python, C ve C++</strong> ile yazılım geliştirirken; <strong>Raspberry Pi, STM32 ve ESP32</strong> gibi kartlarla donanım projelerini hayata geçiriyorum. Kodu sadece ekranda değil, gerçek bir sistemin içinde çalışırken görmek başka bir his.",
           "Bu site; projelerimi, deneyimlerimi ve öğrendiklerimi bir arada tuttuğum dijital evim."],
    exp_h='Deneyim',
-   exp=[('Takım Üyesi', 'AGÜ Roket Takımı · Kayseri', 'Ekim 2026 — Devam ediyor',
+   exp=[('Eğitmen', 'Akıllı Tarım Atölyesi · ÜNİDES', 'Kasım 2026',
+         '15 katılımcı ve 5 takımla 4 günlük uygulamalı atölye: ESP32 ile sensör ölçümü, ESP32-CAM ile cihaz üzerinde yüz algılama, LoRa haberleşmesi ve Raspberry Pi merkez ekranı. Atölye öncesinde tüm devreleri kurup hata ayıkladım ve modüller için bir programlama düzeneği tasarladım.', 'akilli-tarim-atolyesi'),
+        ('Takım Üyesi', 'AGÜ Roket Takımı · Kayseri', 'Ekim 2026 — Devam ediyor',
          'Abdullah Gül Üniversitesi roket takımının üyesiyim.', 'icon:rocket'),
         ('Gömülü Sistemler Geliştiricisi', 'MUSTECH · Kayseri', 'Şubat 2026 — Devam ediyor',
          'IoT tabanlı çevresel izleme sistemleri için gömülü yazılım ve donanım arayüzleri; düşük gürültülü sensör arayüz devreleri ve sensör düğümlerinden bulut veritabanına uzanan veri hatları.', None),
@@ -998,7 +1010,9 @@ ABOUT = {
           "I write software in <strong>Python, C and C++</strong>, and bring hardware projects to life with boards like the <strong>Raspberry Pi, STM32 and ESP32</strong>. Seeing code run not just on a screen but inside a real system is a different feeling.",
           "This site is my digital home, where I keep my projects, experiences and what I've learned in one place."],
    exp_h='Experience',
-   exp=[('Team Member', 'AGÜ Rocket Team · Kayseri', 'October 2026 — Present',
+   exp=[('Instructor', 'Smart Agriculture Workshop · ÜNİDES', 'November 2026',
+         'A 4-day hands-on workshop with 15 participants in 5 teams: sensor readings with ESP32, on-device face detection with ESP32-CAM, LoRa communication and a Raspberry Pi control screen. Before the workshop I built and debugged every circuit and designed a programming jig for the modules.', 'akilli-tarim-atolyesi'),
+        ('Team Member', 'AGÜ Rocket Team · Kayseri', 'October 2026 — Present',
          'Member of the Abdullah Gül University rocket team.', 'icon:rocket'),
         ('Embedded Systems Developer', 'MUSTECH · Kayseri', 'February 2026 — Present',
          'Embedded firmware and hardware interfaces for IoT-based environmental monitoring systems; low-noise sensor interface circuits and data pipelines from sensor nodes to cloud databases.', None),
@@ -1019,8 +1033,9 @@ def build_about(lang):
                        + ''.join(f'<span class="stag">{x}</span>' for x in xs) + '</div></div>' for g, xs in a['skills'])
     exp = ''
     for t, org, d, desc, slug in a['exp']:
-        more = f' <a class="inline-link" href="{rel}{post_url(POST[slug], lang)}">{a["read_more"]}</a>' if slug in POST else ''
-        icon = '💼' if slug is None else ('🚀' if slug == 'icon:rocket' else '🛠️')
+        label = a['read_more'] if slug == 'pcb-tasarim' else ('Atölyeyi oku →' if lang == 'tr' else 'Read about the workshop →')
+        more = f' <a class="inline-link" href="{rel}{post_url(POST[slug], lang)}">{label}</a>' if slug in POST else ''
+        icon = {None: '💼', 'icon:rocket': '🚀', 'akilli-tarim-atolyesi': '🌱'}.get(slug, '🛠️')
         exp += ('      <div class="edu-item">\n'
                 f'        <div class="edu-icon" aria-hidden="true">{icon}</div>\n'
                 f'        <div><div class="edu-title">{t}</div><div class="edu-sub">{org}</div><div class="edu-date">{d}</div><p class="edu-desc">{desc}{more}</p></div>\n'

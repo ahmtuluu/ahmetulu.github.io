@@ -1,0 +1,48 @@
+  <div class="blog-tag">Eğitim · ÜNİDES</div>
+  <h1>4 Günde Akıllı Tarım İstasyonu: ESP32, Kamera ve LoRa ile Uygulamalı Atölye</h1>
+  <div class="blog-meta">Ahmet Ulu · Kasım 2026</div>
+
+  <p>ÜNİDES kapsamında <strong>4 günlük, uygulamalı bir "Akıllı Tarım Atölyesi"</strong> düzenledik. <strong>15 katılımcı</strong>, <strong>5 takım</strong> halinde çalıştı ve her takım hayali <strong>Yeşilvadi Kooperatifi</strong>'nin bir tarla parselinden sorumluydu. Dört günün sonunda beş parselin verisi tek bir ekranda, canlı olarak akıyordu. Bu yazıda hem atölyeyi hem de perde arkasındaki hazırlığı anlatıyorum.</p>
+
+  <figure class="blog-figure"><img src="atolye.jpg" class="blog-img" alt="Akıllı Tarım Atölyesi: projeksiyonda breadboard anlatımı, masalarda dizüstü bilgisayarlarla çalışan katılımcılar" width="1600" height="1200" loading="eager" decoding="async"><figcaption>1. gün: breadboard'da hangi deliklerin birbirine bağlı olduğunu konuşarak başladık</figcaption></figure>
+
+  <h3>Dört gün, dört adım</h3>
+  <p>Her gün, bir önceki günün üzerine bir katman ekledi. Amaç, bir istasyonun sensörden merkeze kadar nasıl çalıştığını parça parça kurarak görmekti.</p>
+  <div class="days">
+    <div class="day"><span class="day-n">1. gün</span><h4>Tarlayı Dinle</h4><p>ESP32 ile toprak nemi, su sıcaklığı ve hava ölçümü. Breadboard'da devre kurma ve Arduino IDE ile kod yükleme.</p></div>
+    <div class="day"><span class="day-n">2. gün</span><h4>Tarlayı Gör</h4><p>ESP32-CAM ile <strong>cihazın üzerinde</strong> yüz algılama: tarlaya izinsiz biri girdiğinde istasyon bunu kendisi fark ediyor.</p></div>
+    <div class="day"><span class="day-n">3. gün</span><h4>Mesafeyi Aş</h4><p>Wi-Fi olmayan tarladan <strong>LoRa</strong> (E22, 868 MHz) ile kilometrelerce öteye toprak nemi ve kamera verisi gönderme.</p></div>
+    <div class="day"><span class="day-n">4. gün</span><h4>Merkeze Bağla</h4><p>Beş parselin verisi Raspberry Pi'deki merkez ekranında, projeksiyonda canlı. Tarlada biri görülünce kart kırmızıya dönüyor: <strong>"TARLADA BİRİ VAR!"</strong></p></div>
+  </div>
+
+  <h3>En sevdiğim detay: fotoğraf tarlada kalıyor</h3>
+  <p>2. günde kamera, görüntüyü bir sunucuya göndermiyor; yüz olup olmadığına <strong>kartın kendisi</strong> karar veriyor ve dışarıya yalnızca "yüz var" bilgisi çıkıyor. Bu hem mahremiyet için daha doğru hem de LoRa gibi çok düşük veri hızlı bir hatta mantıklı olan tek yol: bir fotoğrafı göndermek dakikalar sürerken, tek bir karar birkaç baytlık bir mesaj.</p>
+
+  <h3>Perde arkası: atölyeden önceki saatler</h3>
+  <p>Atölye günü her şeyin ilk seferde çalışması için önce bütün takımların devrelerini kendim kurdum ve <strong>saatlerce hata ayıkladım</strong>. Kablo, pin, besleme ve modül ayarları tek tek kontrol edildi; sensör okumaları ve LoRa haberleşmesi her set için masada denendi.</p>
+  <div class="photo-grid">
+    <figure><img src="programlayici.jpg" class="blog-img" alt="Delikli pertinaks üzerinde ESP32-CAM, USB-TTL dönüştürücü ve antenli E22 LoRa modülünden oluşan programlama düzeneği" width="880" height="1100" loading="lazy" decoding="async"><figcaption>Kendi kurduğum programlama düzeneği: kamera ve LoRa modülü aynı kartta</figcaption></figure>
+    <figure><img src="lora-testi.jpg" class="blog-img" alt="İki ESP32, iki E22 LoRa modülü ve kapasitif toprak nemi sensörüyle masada kurulmuş test düzeneği" width="880" height="1100" loading="lazy" decoding="async"><figcaption>Atölye öncesi LoRa testi: verici ve alıcı, yanında toprak nemi sensörü</figcaption></figure>
+  </div>
+  <p>Kameraları ve LoRa modüllerini tek tek kablolayıp programlamak çok zaman alacaktı. Bu yüzden delikli pertinaks üzerinde, modülleri <strong>takıp çıkararak</strong> USB-TTL dönüştürücüyle programlayabileceğim bir düzenek kurdum. ESP32-CAM'i programlama moduna almak ve LoRa modülünü ayar moduna geçirmek için belirli pinlerin seviyesini değiştirmek gerekiyor; her seferinde kablo sökmek yerine bunu karta eklediğim bir <strong>anahtarla</strong> yapıyorum. Böylece bütün modüller sırayla ve hatasız hazırlandı.</p>
+
+  <h3>Katılımcılar ne yaptı?</h3>
+  <figure class="blog-figure narrow"><img src="uygulama.jpg" class="blog-img" alt="Atölyede bir katılımcıyla birlikte breadboard üzerindeki devrenin kablolarını kontrol ederken" width="880" height="1100" loading="lazy" decoding="async"><figcaption>Hata ayıklama, atölyenin en öğretici kısmıydı</figcaption></figure>
+  <p>Hazır kurulmuş bir düzeneğe bakmak yerine herkes devresini <strong>kendi eliyle kurdu</strong>, kodu <strong>kendisi yükledi</strong>. Bir sensör okumayınca ya da LoRa mesajı gelmeyince sorunu takımca bulduk: yanlış pin mi, gevşek kablo mu, yanlış baud hızı mı? Bence asıl öğrenme tam da bu anlarda oluyor.</p>
+
+  <h3>Neden bu yaklaşım?</h3>
+  <ul>
+    <li><strong>Teoriden uygulamaya:</strong> Her kavram, aynı gün masada çalışan bir devreye dönüştü.</li>
+    <li><strong>Takım çalışması:</strong> Beş takım kendi parselini kurdu, son gün hepsi tek bir merkezde birleşti.</li>
+    <li><strong>Gerçek soruna düşük maliyetli çözüm:</strong> ESP32, ESP32-CAM ve LoRa modülleri gibi uygun fiyatlı parçalarla, internet olmayan bir tarlayı izleyen bir sistem kurulabiliyor.</li>
+  </ul>
+
+  <div class="tech-box">
+    <h4>Atölye özeti</h4>
+    <div class="tech-row"><span class="comp">Format</span><span class="detail">4 gün · 15 katılımcı · 5 takım</span></div>
+    <div class="tech-row"><span class="comp">Donanım</span><span class="detail">ESP32, ESP32-CAM, E22 LoRa (868 MHz), toprak nemi ve sıcaklık sensörleri, Raspberry Pi</span></div>
+    <div class="tech-row"><span class="comp">Yazılım</span><span class="detail">Arduino IDE, cihaz üzerinde yüz algılama, merkez ekranı</span></div>
+    <div class="tech-row"><span class="comp">Senaryo</span><span class="detail">Yeşilvadi Kooperatifi: her takım bir tarla parseli</span></div>
+  </div>
+
+  <p>Katılan herkese ve emeği geçen ekip arkadaşlarıma teşekkürler. Bu atölyedeki senaryo, üzerinde çalıştığım <a href="../akilli-tarim/su-analizi.html">akıllı tarım projelerinin</a> sahadaki ihtiyaçlarından besleniyor.</p>

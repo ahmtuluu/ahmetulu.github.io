@@ -1279,3 +1279,12 @@ details.code-full pre.code{margin:0;border-radius:0 0 12px 12px;border-width:1px
 /* Ana sayfa mottosu */
 .motto{font-family:var(--serif);font-style:italic;font-size:18px;line-height:1.5;color:var(--text);margin:0 0 16px;padding-left:14px;border-left:2px solid var(--accent);}
 @media (max-width:600px){.motto{font-size:16.5px;}}
+
+/* Atölye yazısı: gün kartları, dar görsel */
+.days{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:22px 0 28px;}
+.day{padding:16px 18px;border-radius:14px;border:1px solid var(--border);background:linear-gradient(150deg,rgba(var(--accent-rgb),.07),transparent 60%),var(--surface);}
+.day-n{display:inline-block;font-size:11px;letter-spacing:1.4px;text-transform:uppercase;color:var(--on-accent);background:var(--accent);padding:3px 9px;border-radius:6px;font-weight:600;}
+.article .day h4{font-family:var(--serif);font-size:19px;font-weight:400;color:var(--text);margin:10px 0 6px;}
+.article .day p{font-size:14.5px;line-height:1.6;margin:0;}
+.blog-figure.narrow .blog-img{max-width:440px;width:100%;}
+@media (max-width:600px){.days{grid-template-columns:1fr;}}
