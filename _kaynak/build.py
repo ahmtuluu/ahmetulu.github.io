@@ -836,6 +836,7 @@ def build_home(lang):
         desc = "Ahmet Ulu — Kayseri'den elektrik-elektronik mühendisliği öğrencisi. Gömülü sistemler, IoT ve PCB tasarımı projeleri, yazılar ve deneyimler."
         l1, l2 = 'Merhaba, ben', 'Ahmet Ulu.'
         role = 'Gömülü Sistemler · IoT · PCB Tasarımı'
+        motto = 'Yetenek başlatır, emek bitirir.'
         intro = 'Elektrik-elektronik öğrencisiyim. Asıl öğrendiklerimin çoğu ders dışında, bir şeyler yaparken ortaya çıktı: sensörlerden PCB\'lere, Raspberry Pi\'den mobil uygulamalara.'
         b1, b2 = 'Projelerime bak', 'İletişime geç'
         avail = 'Freelance PCB işlerine açığım'
@@ -855,6 +856,7 @@ def build_home(lang):
         desc = 'Ahmet Ulu — an electrical and electronics engineering student from Kayseri, Türkiye. Embedded systems, IoT and PCB design projects, posts and experiences.'
         l1, l2 = "Hi, I'm", 'Ahmet Ulu.'
         role = 'Embedded Systems · IoT · PCB Design'
+        motto = 'Talent starts it, hard work finishes it.'
         intro = "I'm an electrical and electronics engineering student. Most of what I've really learned came from outside the classroom, while building things: from sensors to PCBs, from Raspberry Pi to mobile apps."
         b1, b2 = 'See my projects', 'Get in touch'
         avail = 'Open to freelance PCB work'
@@ -896,6 +898,7 @@ def build_home(lang):
         <a class="avail" href="{P('pcb')}"><span class="dot" aria-hidden="true"></span>{avail}</a>
         <h1 class="home-title" id="homeTitle"><span class="tline">{l1}</span><em class="tline">{l2}</em></h1>
         <div class="role">{role}</div>
+        <p class="motto">“{motto}”</p>
         <p class="home-desc">{intro}</p>
         <div class="home-cta">
           <a class="btn btn-primary" href="{P('projects')}">{b1}</a>
